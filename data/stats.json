@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-28T10:14:43.541Z",
+  "updated": "2026-11-28T18:51:47.934Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9107010,
-      "videos": 701,
+      "views": 9111338,
+      "videos": 702,
       "source": "api"
     },
     "twitch": {
@@ -13,7 +13,7 @@
       "source": "api"
     },
     "instagram": {
-      "followers": 18624,
+      "followers": 18638,
       "videos": 10,
       "source": "api"
     },
@@ -28,60 +28,60 @@
   },
   "youtubeLatest": [
     {
+      "id": "PFnAQe4-MCc",
+      "title": "¿Me pediste una mecánica en los comentarios? Estas son las 3 más pedidas 🔥 #rocketleague #mecanicas",
+      "published": "2026-11-28T15:19:27Z",
+      "views": 824,
+      "likes": 28
+    },
+    {
       "id": "lD87DHPlhmw",
       "title": "¿Qué IA hizo el mejor Rocket League? 🏆 3° Gemini, 2° ChatGPT, 1° Claude. ¿Estás de acuerdo con el ra",
       "published": "2026-11-27T22:16:31Z",
-      "views": 821,
+      "views": 832,
       "likes": 6
     },
     {
       "id": "1hQDhFRmmRk",
       "title": "El wavedash es súper útil pero casi nadie lo usa en partido: 3 casos + 2 extra 🚀 #rocketleague #wave",
       "published": "2026-11-27T15:14:12Z",
-      "views": 1588,
-      "likes": 47
+      "views": 1808,
+      "likes": 59
     },
     {
       "id": "pAOtr6HaoiU",
       "title": "Le pedí a ChatGPT que cree Rocket League y me decepcionó 😬 El auto se desliza, el R2 no acelera… per",
       "published": "2026-11-27T11:11:00Z",
-      "views": 1175,
-      "likes": 15
+      "views": 1224,
+      "likes": 18
     },
     {
       "id": "SaaafahEpiE",
       "title": "Gemini creó Rocket League… y los autos EXPLOTAN con solo tocarse 💥😂 La pelota no cae, rebota por tod",
       "published": "2026-11-27T08:08:50Z",
-      "views": 1117,
-      "likes": 9
+      "views": 1165,
+      "likes": 12
     },
     {
       "id": "gfr4ihnNJMY",
       "title": "Le pedí a ChatGPT, Gemini y Claude que me creen Rocket League desde CERO 🤖⚽ Mismo prompt, una sola c",
       "published": "2026-11-27T06:06:35Z",
-      "views": 1407,
-      "likes": 18
+      "views": 1487,
+      "likes": 22
     },
     {
       "id": "-Oc-rIt0EBg",
       "title": "ChatGPT vs Gemini vs Claude: Crean ROCKET LEAGUE desde CERO",
       "published": "2026-11-27T04:23:19Z",
-      "views": 418,
-      "likes": 14
+      "views": 543,
+      "likes": 15
     },
     {
       "id": "ajPpwx0PMh4",
       "title": "¿Te piden defender y no tenés turbo? Aprendé el WALL DASH en 3 pasos 🧱⚡ #rocketleague #walldash #roc",
       "published": "2026-11-26T15:05:06Z",
-      "views": 1952,
-      "likes": 77
-    },
-    {
-      "id": "iHNMApjfaik",
-      "title": "¿Te sale mal el wavedash? Estos son los 3 errores que lo arruinan 🚀 #rocketleague #wavedash #rocketl",
-      "published": "2026-11-25T15:58:40Z",
-      "views": 1883,
-      "likes": 94
+      "views": 2121,
+      "likes": 84
     }
   ],
   "audience": {
