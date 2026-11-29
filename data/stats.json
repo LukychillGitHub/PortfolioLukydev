@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-29T17:42:16.699Z",
+  "updated": "2026-11-29T23:59:56.872Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
       "views": 9117464,
-      "videos": 705,
+      "videos": 710,
       "source": "api"
     },
     "twitch": {
-      "followers": 47711,
+      "followers": 47714,
       "source": "api"
     },
     "instagram": {
-      "followers": 18668,
+      "followers": 18748,
       "videos": 10,
       "source": "api"
     },
@@ -28,88 +28,88 @@
   },
   "youtubeLatest": [
     {
+      "id": "2zwYEpjVcSE",
+      "title": "\"Para mí Gemini va a ser de los peores\"… y me sacó diamantes 💎 Pero después pasó algo. ¿Lo logró? Vi",
+      "published": "2026-11-29T21:26:11Z",
+      "views": 757,
+      "likes": 14
+    },
+    {
+      "id": "73RZVEG4a1E",
+      "title": "#Minecraft en #RocketLeague ? como es esto posible ?! UN POQUITITO DE HUMORCITO - #lukychill #fyp #p",
+      "published": "2026-11-29T20:23:14Z",
+      "views": 16,
+      "likes": 2
+    },
+    {
+      "id": "QKT2C3ET7gk",
+      "title": "@ A ESE AMIGO QUE LE GANARIAS EN ESTE MAPA - #fyp#parati#rocketleague#rl#rlclip#rlclips#lukychill#fy",
+      "published": "2026-11-29T20:15:55Z",
+      "views": 12,
+      "likes": 3
+    },
+    {
+      "id": "b7u1a666Uvw",
+      "title": "NOO TODO PORQUE ME FALTO CALCULAR ESO - Creditos al del audio por la voz - #fyp#parati#foryou#foryou",
+      "published": "2026-11-29T20:14:40Z",
+      "views": 18,
+      "likes": 3
+    },
+    {
+      "id": "eo-GDBzyY2U",
+      "title": "RECORD 10 MERCS 🏆 #gg - #rocketleague - #fyp#foryou#foryoupage#parati#viral#record#lukychill#rl#rock",
+      "published": "2026-11-29T20:13:48Z",
+      "views": 12,
+      "likes": 1
+    },
+    {
       "id": "YxipMVYLDhg",
       "title": "¿Creés que estas mecánicas son solo para pros? Son más fáciles de lo que parecen 😮 #rocketleague #me",
       "published": "2026-11-29T15:23:24Z",
-      "views": 772,
-      "likes": 30
+      "views": 2419,
+      "likes": 123
     },
     {
       "id": "NX8PuMuJhKI",
       "title": "Le pedí a 3 IAs que me creen Minecraft desde cero 🧱 Una hizo diamantes, otra el creeper… y otra inve",
       "published": "2026-11-29T12:21:35Z",
-      "views": 759,
+      "views": 1088,
       "likes": 16
     },
     {
       "id": "4j1cTTypPpU",
       "title": "ChatGPT vs Gemini vs Claude: Crean MINECRAFT desde CERO",
       "published": "2026-11-29T03:14:51Z",
-      "views": 32,
+      "views": 73,
       "likes": 3
-    },
-    {
-      "id": "PFnAQe4-MCc",
-      "title": "¿Me pediste una mecánica en los comentarios? Estas son las 3 más pedidas 🔥 #rocketleague #mecanicas",
-      "published": "2026-11-28T15:19:27Z",
-      "views": 1801,
-      "likes": 60
-    },
-    {
-      "id": "lD87DHPlhmw",
-      "title": "¿Qué IA hizo el mejor Rocket League? 🏆 3° Gemini, 2° ChatGPT, 1° Claude. ¿Estás de acuerdo con el ra",
-      "published": "2026-11-27T22:16:31Z",
-      "views": 964,
-      "likes": 6
-    },
-    {
-      "id": "1hQDhFRmmRk",
-      "title": "El wavedash es súper útil pero casi nadie lo usa en partido: 3 casos + 2 extra 🚀 #rocketleague #wave",
-      "published": "2026-11-27T15:14:12Z",
-      "views": 2405,
-      "likes": 85
-    },
-    {
-      "id": "pAOtr6HaoiU",
-      "title": "Le pedí a ChatGPT que cree Rocket League y me decepcionó 😬 El auto se desliza, el R2 no acelera… per",
-      "published": "2026-11-27T11:11:00Z",
-      "views": 1331,
-      "likes": 20
-    },
-    {
-      "id": "SaaafahEpiE",
-      "title": "Gemini creó Rocket League… y los autos EXPLOTAN con solo tocarse 💥😂 La pelota no cae, rebota por tod",
-      "published": "2026-11-27T08:08:50Z",
-      "views": 1317,
-      "likes": 15
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3349,
-        "18-24": 6161,
-        "25-34": 6629,
-        "35-44": 1453,
-        "45-54": 655,
+        "13-17": 3356,
+        "18-24": 6173,
+        "25-34": 6632,
+        "35-44": 1457,
+        "45-54": 659,
         "55-64": 143,
         "65+": 167
       },
       "gender": {
         "F": 662,
-        "M": 13350,
-        "U": 4545
+        "M": 13378,
+        "U": 4547
       },
       "country": {
         "DE": 8,
         "PR": 91,
         "BE": 4,
-        "PT": 31,
+        "PT": 30,
         "JP": 3,
         "HN": 110,
         "PY": 226,
-        "DO": 81,
-        "FR": 13,
+        "DO": 82,
+        "FR": 12,
         "HU": 7,
         "BO": 81,
         "BR": 97,
@@ -118,8 +118,8 @@
         "ID": 4,
         "GB": 7,
         "CA": 19,
-        "EC": 286,
-        "US": 442,
+        "EC": 287,
+        "US": 441,
         "EG": 2,
         "AD": 3,
         "SV": 112,
@@ -127,16 +127,16 @@
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "CL": 1324,
+        "CL": 1329,
         "IT": 42,
-        "MX": 4036,
-        "CO": 694,
-        "GT": 150,
+        "MX": 4046,
+        "CO": 697,
+        "GT": 151,
         "ES": 1801,
-        "CR": 190,
-        "VE": 354,
+        "CR": 191,
+        "VE": 355,
         "PA": 74,
-        "AR": 7135,
+        "AR": 7146,
         "CU": 106,
         "CW": 2,
         "AU": 9,
