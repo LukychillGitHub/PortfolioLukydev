@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-30T07:58:38.905Z",
+  "updated": "2026-11-30T21:16:30.697Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9125744,
-      "videos": 710,
+      "views": 9132842,
+      "videos": 713,
       "source": "api"
     },
     "twitch": {
-      "followers": 47714,
+      "followers": 47717,
       "source": "api"
     },
     "instagram": {
-      "followers": 18855,
+      "followers": 19045,
       "videos": 10,
       "source": "api"
     },
@@ -28,60 +28,60 @@
   },
   "youtubeLatest": [
     {
+      "id": "8xo2OjR6mSo",
+      "title": "Claude no quiso hacer el creeper por el copyright… así que inventó a Petardo 🧨 ¿Ganó Claude? Video c",
+      "published": "2026-11-30T20:32:58Z",
+      "views": 17,
+      "likes": 0
+    },
+    {
+      "id": "EUW0-lrqung",
+      "title": "¿Vas en el aire como una bolsa de papas? Configurá y practicá el AIR ROLL en 3 pasos 🌀 #rocketleague",
+      "published": "2026-11-30T15:31:00Z",
+      "views": 1378,
+      "likes": 62
+    },
+    {
+      "id": "UOGlpUGtlrs",
+      "title": "ChatGPT hizo el creeper 😱 Medalla y puntazo extra… pero no todo fue perfecto. ¿Y Claude? Mirá cómo t",
+      "published": "2026-11-30T13:28:33Z",
+      "views": 1123,
+      "likes": 14
+    },
+    {
       "id": "2zwYEpjVcSE",
       "title": "\"Para mí Gemini va a ser de los peores\"… y me sacó diamantes 💎 Pero después pasó algo. ¿Lo logró? Vi",
       "published": "2026-11-29T21:26:11Z",
-      "views": 1072,
+      "views": 1074,
       "likes": 13
     },
     {
       "id": "73RZVEG4a1E",
       "title": "#Minecraft en #RocketLeague ? como es esto posible ?! UN POQUITITO DE HUMORCITO - #lukychill #fyp #p",
       "published": "2026-11-29T20:23:14Z",
-      "views": 42,
-      "likes": 2
+      "views": 57,
+      "likes": 3
     },
     {
       "id": "QKT2C3ET7gk",
       "title": "@ A ESE AMIGO QUE LE GANARIAS EN ESTE MAPA - #fyp#parati#rocketleague#rl#rlclip#rlclips#lukychill#fy",
       "published": "2026-11-29T20:15:55Z",
-      "views": 35,
-      "likes": 5
+      "views": 40,
+      "likes": 6
     },
     {
       "id": "b7u1a666Uvw",
       "title": "NOO TODO PORQUE ME FALTO CALCULAR ESO - Creditos al del audio por la voz - #fyp#parati#foryou#foryou",
       "published": "2026-11-29T20:14:40Z",
-      "views": 51,
-      "likes": 4
+      "views": 63,
+      "likes": 6
     },
     {
       "id": "eo-GDBzyY2U",
       "title": "RECORD 10 MERCS 🏆 #gg - #rocketleague - #fyp#foryou#foryoupage#parati#viral#record#lukychill#rl#rock",
       "published": "2026-11-29T20:13:48Z",
-      "views": 31,
-      "likes": 3
-    },
-    {
-      "id": "YxipMVYLDhg",
-      "title": "¿Creés que estas mecánicas son solo para pros? Son más fáciles de lo que parecen 😮 #rocketleague #me",
-      "published": "2026-11-29T15:23:24Z",
-      "views": 4050,
-      "likes": 214
-    },
-    {
-      "id": "NX8PuMuJhKI",
-      "title": "Le pedí a 3 IAs que me creen Minecraft desde cero 🧱 Una hizo diamantes, otra el creeper… y otra inve",
-      "published": "2026-11-29T12:21:35Z",
-      "views": 1224,
-      "likes": 15
-    },
-    {
-      "id": "4j1cTTypPpU",
-      "title": "ChatGPT vs Gemini vs Claude: Crean MINECRAFT desde CERO",
-      "published": "2026-11-29T03:14:51Z",
-      "views": 109,
-      "likes": 3
+      "views": 40,
+      "likes": 4
     }
   ],
   "audience": {
