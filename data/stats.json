@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T21:16:30.697Z",
+  "updated": "2026-12-01T10:44:42.341Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9132842,
+      "views": 9140064,
       "videos": 713,
       "source": "api"
     },
@@ -13,7 +13,7 @@
       "source": "api"
     },
     "instagram": {
-      "followers": 19045,
+      "followers": 19121,
       "videos": 10,
       "source": "api"
     },
@@ -31,120 +31,120 @@
       "id": "8xo2OjR6mSo",
       "title": "Claude no quiso hacer el creeper por el copyright… así que inventó a Petardo 🧨 ¿Ganó Claude? Video c",
       "published": "2026-11-30T20:32:58Z",
-      "views": 17,
-      "likes": 0
+      "views": 391,
+      "likes": 4
     },
     {
       "id": "EUW0-lrqung",
       "title": "¿Vas en el aire como una bolsa de papas? Configurá y practicá el AIR ROLL en 3 pasos 🌀 #rocketleague",
       "published": "2026-11-30T15:31:00Z",
-      "views": 1378,
-      "likes": 62
+      "views": 2399,
+      "likes": 94
     },
     {
       "id": "UOGlpUGtlrs",
       "title": "ChatGPT hizo el creeper 😱 Medalla y puntazo extra… pero no todo fue perfecto. ¿Y Claude? Mirá cómo t",
       "published": "2026-11-30T13:28:33Z",
-      "views": 1123,
+      "views": 1186,
       "likes": 14
     },
     {
       "id": "2zwYEpjVcSE",
       "title": "\"Para mí Gemini va a ser de los peores\"… y me sacó diamantes 💎 Pero después pasó algo. ¿Lo logró? Vi",
       "published": "2026-11-29T21:26:11Z",
-      "views": 1074,
+      "views": 1098,
       "likes": 13
     },
     {
       "id": "73RZVEG4a1E",
       "title": "#Minecraft en #RocketLeague ? como es esto posible ?! UN POQUITITO DE HUMORCITO - #lukychill #fyp #p",
       "published": "2026-11-29T20:23:14Z",
-      "views": 57,
+      "views": 81,
       "likes": 3
     },
     {
       "id": "QKT2C3ET7gk",
       "title": "@ A ESE AMIGO QUE LE GANARIAS EN ESTE MAPA - #fyp#parati#rocketleague#rl#rlclip#rlclips#lukychill#fy",
       "published": "2026-11-29T20:15:55Z",
-      "views": 40,
+      "views": 63,
       "likes": 6
     },
     {
       "id": "b7u1a666Uvw",
       "title": "NOO TODO PORQUE ME FALTO CALCULAR ESO - Creditos al del audio por la voz - #fyp#parati#foryou#foryou",
       "published": "2026-11-29T20:14:40Z",
-      "views": 63,
+      "views": 91,
       "likes": 6
     },
     {
       "id": "eo-GDBzyY2U",
       "title": "RECORD 10 MERCS 🏆 #gg - #rocketleague - #fyp#foryou#foryoupage#parati#viral#record#lukychill#rl#rock",
       "published": "2026-11-29T20:13:48Z",
-      "views": 40,
+      "views": 50,
       "likes": 4
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3356,
-        "18-24": 6173,
-        "25-34": 6632,
-        "35-44": 1457,
-        "45-54": 659,
-        "55-64": 143,
-        "65+": 167
+        "13-17": 3394,
+        "18-24": 6235,
+        "25-34": 6718,
+        "35-44": 1471,
+        "45-54": 663,
+        "55-64": 144,
+        "65+": 168
       },
       "gender": {
-        "F": 662,
-        "M": 13378,
-        "U": 4547
+        "F": 666,
+        "M": 13550,
+        "U": 4577
       },
       "country": {
         "DE": 8,
-        "PR": 91,
+        "PR": 92,
         "BE": 4,
-        "PT": 30,
+        "PT": 31,
         "JP": 3,
-        "HN": 110,
+        "HN": 111,
         "PY": 226,
         "DO": 82,
         "FR": 12,
         "HU": 7,
-        "BO": 81,
+        "BO": 84,
         "BR": 97,
         "MA": 7,
         "DZ": 7,
         "ID": 4,
-        "GB": 7,
+        "GB": 6,
         "CA": 19,
-        "EC": 287,
-        "US": 441,
-        "EG": 2,
+        "EC": 294,
+        "US": 448,
         "AD": 3,
-        "SV": 112,
-        "UY": 450,
+        "SV": 116,
+        "UY": 451,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "CL": 1329,
-        "IT": 42,
-        "MX": 4046,
-        "CO": 697,
-        "GT": 151,
-        "ES": 1801,
-        "CR": 191,
-        "VE": 355,
-        "PA": 74,
-        "AR": 7146,
-        "CU": 106,
-        "CW": 2,
+        "CL": 1344,
+        "CN": 2,
+        "IT": 43,
+        "MX": 4127,
+        "CO": 709,
+        "GT": 152,
+        "ES": 1815,
+        "CR": 194,
+        "VE": 357,
+        "PA": 77,
+        "AR": 7189,
+        "CU": 108,
         "AU": 9,
-        "PE": 405,
+        "PE": 409,
         "TN": 4,
-        "NI": 63,
+        "NI": 64,
         "PL": 5,
         "RO": 3,
+        "NL": 2,
         "TR": 6
       }
     },
