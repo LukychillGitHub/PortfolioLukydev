@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-04T16:54:15.012Z",
+  "updated": "2026-12-04T23:49:59.404Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9172407,
-      "videos": 723,
+      "views": 9182516,
+      "videos": 724,
       "source": "api"
     },
     "twitch": {
-      "followers": 47717,
+      "followers": 47716,
       "source": "api"
     },
     "instagram": {
-      "followers": 19386,
+      "followers": 19403,
       "videos": 10,
       "source": "api"
     },
@@ -28,60 +28,60 @@
   },
   "youtubeLatest": [
     {
+      "id": "0-GAQf_MvwM",
+      "title": "¿Tu amigo sufre de OPEN FOBIA? Este mapa es para él 😂 Arrobalo en los comentarios #rocketleague #rl",
+      "published": "2026-12-04T21:02:17Z",
+      "views": 725,
+      "likes": 9
+    },
+    {
       "id": "HdI6Sq2gQsE",
       "title": "¿Intentás el half flip y te meten gol por tu culpa? Estos 3 errores lo arruinan 🔄 #rocketleague #hal",
       "published": "2026-12-04T15:59:58Z",
-      "views": 42,
-      "likes": 2
+      "views": 1588,
+      "likes": 48
     },
     {
       "id": "CabQDSIxQJ4",
       "title": "Mecánicas inútiles que nadie te enseña en Rocket League 🚗💨 ¿Creen poder hacer el dos ruedas? #rocket",
       "published": "2026-12-03T21:56:55Z",
-      "views": 1212,
-      "likes": 45
+      "views": 1807,
+      "likes": 66
     },
     {
       "id": "iPeGBTwp804",
       "title": "El mejor mapa para practicar el dribbling 🔥 ¿Hasta qué punto llegarías? #rocketleague #rl #mapas #wo",
       "published": "2026-12-03T20:54:17Z",
-      "views": 2345,
-      "likes": 167
+      "views": 6546,
+      "likes": 226
     },
     {
       "id": "e1pvyG_btnI",
       "title": "¿Tu amigo te hizo un flip reset y no entendiste nada? Te lo explico en 3 simples pasos 👀🚀 #rocketlea",
       "published": "2026-12-03T15:52:18Z",
-      "views": 1645,
-      "likes": 82
+      "views": 2027,
+      "likes": 100
     },
     {
       "id": "G5AAjyH0Iwo",
       "title": "Si todos tus goles en Rocket League tuvieran que ser con una sola mecánica… ¿cuál decidirías? 🤔 Yo,",
       "published": "2026-12-02T21:48:33Z",
-      "views": 1641,
-      "likes": 47
+      "views": 1804,
+      "likes": 52
     },
     {
       "id": "2tKMhTeVgjo",
       "title": "¿Sos malo tirando al arco? Practicá la puntería con ANGRY BALLS 🐦 ¿Podrías hacer pleno de 3 estrella",
       "published": "2026-12-02T20:46:40Z",
-      "views": 6316,
-      "likes": 147
+      "views": 6566,
+      "likes": 156
     },
     {
       "id": "xTfmjJzqgxA",
       "title": "¿No te sale el airdribbling? Estos son los 3 errores más comunes ⚽🚗 #rocketleague #dribbling #rocket",
       "published": "2026-12-02T15:44:15Z",
-      "views": 6343,
-      "likes": 396
-    },
-    {
-      "id": "40l-t_F12jw",
-      "title": "Mecánicas difíciles que puedes aprender en Rocket League 🔥 El Astral Pinch: desde la esquina y adent",
-      "published": "2026-12-02T02:41:16Z",
-      "views": 2252,
-      "likes": 108
+      "views": 6867,
+      "likes": 424
     }
   ],
   "audience": {
