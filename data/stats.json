@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-03T11:21:49.077Z",
+  "updated": "2026-12-04T07:49:29.267Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9160207,
-      "videos": 719,
+      "views": 9172407,
+      "videos": 722,
       "source": "api"
     },
     "twitch": {
@@ -13,7 +13,7 @@
       "source": "api"
     },
     "instagram": {
-      "followers": 19282,
+      "followers": 19357,
       "videos": 10,
       "source": "api"
     },
@@ -28,77 +28,77 @@
   },
   "youtubeLatest": [
     {
+      "id": "CabQDSIxQJ4",
+      "title": "Mecánicas inútiles que nadie te enseña en Rocket League 🚗💨 ¿Creen poder hacer el dos ruedas? #rocket",
+      "published": "2026-12-03T21:56:55Z",
+      "views": 1036,
+      "likes": 36
+    },
+    {
+      "id": "iPeGBTwp804",
+      "title": "El mejor mapa para practicar el dribbling 🔥 ¿Hasta qué punto llegarías? #rocketleague #rl #mapas #wo",
+      "published": "2026-12-03T20:54:17Z",
+      "views": 1547,
+      "likes": 66
+    },
+    {
+      "id": "e1pvyG_btnI",
+      "title": "¿Tu amigo te hizo un flip reset y no entendiste nada? Te lo explico en 3 simples pasos 👀🚀 #rocketlea",
+      "published": "2026-12-03T15:52:18Z",
+      "views": 1437,
+      "likes": 59
+    },
+    {
       "id": "G5AAjyH0Iwo",
       "title": "Si todos tus goles en Rocket League tuvieran que ser con una sola mecánica… ¿cuál decidirías? 🤔 Yo,",
       "published": "2026-12-02T21:48:33Z",
-      "views": 1185,
-      "likes": 28
+      "views": 1528,
+      "likes": 43
     },
     {
       "id": "2tKMhTeVgjo",
       "title": "¿Sos malo tirando al arco? Practicá la puntería con ANGRY BALLS 🐦 ¿Podrías hacer pleno de 3 estrella",
       "published": "2026-12-02T20:46:40Z",
-      "views": 1563,
-      "likes": 51
+      "views": 6144,
+      "likes": 140
     },
     {
       "id": "xTfmjJzqgxA",
       "title": "¿No te sale el airdribbling? Estos son los 3 errores más comunes ⚽🚗 #rocketleague #dribbling #rocket",
       "published": "2026-12-02T15:44:15Z",
-      "views": 2713,
-      "likes": 158
+      "views": 6064,
+      "likes": 375
     },
     {
       "id": "40l-t_F12jw",
       "title": "Mecánicas difíciles que puedes aprender en Rocket League 🔥 El Astral Pinch: desde la esquina y adent",
       "published": "2026-12-02T02:41:16Z",
-      "views": 1733,
-      "likes": 77
+      "views": 2157,
+      "likes": 98
     },
     {
       "id": "nTUJK0CaIf4",
       "title": "¿Sabés volar pero nunca le pegás a donde querés? Apuntá tus aéreos en 3 pasos 🎯 #rocketleague #aeria",
       "published": "2026-12-01T15:37:12Z",
-      "views": 3451,
-      "likes": 221
-    },
-    {
-      "id": "NkzO7SoFleU",
-      "title": "¿Qué IA hizo el mejor Minecraft? Gemini, ChatGPT o Claude: estuvo muy peleado 🤔 Comentá cuál ganó pa",
-      "published": "2026-12-01T11:35:28Z",
-      "views": 908,
-      "likes": 13
-    },
-    {
-      "id": "8xo2OjR6mSo",
-      "title": "Claude no quiso hacer el creeper por el copyright… así que inventó a Petardo 🧨 ¿Ganó Claude? Video c",
-      "published": "2026-11-30T20:32:58Z",
-      "views": 552,
-      "likes": 9
-    },
-    {
-      "id": "EUW0-lrqung",
-      "title": "¿Vas en el aire como una bolsa de papas? Configurá y practicá el AIR ROLL en 3 pasos 🌀 #rocketleague",
-      "published": "2026-11-30T15:31:00Z",
-      "views": 5425,
-      "likes": 290
+      "views": 3752,
+      "likes": 248
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3482,
-        "18-24": 6361,
-        "25-34": 6824,
-        "35-44": 1495,
-        "45-54": 674,
-        "55-64": 146,
+        "13-17": 3496,
+        "18-24": 6377,
+        "25-34": 6849,
+        "35-44": 1500,
+        "45-54": 678,
+        "55-64": 147,
         "65+": 171
       },
       "gender": {
-        "F": 676,
-        "M": 13825,
-        "U": 4652
+        "F": 674,
+        "M": 13876,
+        "U": 4668
       },
       "country": {
         "DE": 8,
@@ -106,41 +106,41 @@
         "BE": 5,
         "PT": 32,
         "JP": 3,
-        "HN": 113,
-        "PY": 232,
-        "DO": 86,
+        "HN": 114,
+        "PY": 233,
+        "DO": 85,
         "FR": 12,
         "HU": 7,
-        "BO": 86,
-        "BR": 101,
+        "BO": 85,
+        "BR": 100,
         "MA": 7,
         "DZ": 7,
         "ID": 4,
         "GB": 6,
+        "OM": 2,
         "CA": 19,
-        "EC": 300,
-        "US": 455,
+        "EC": 302,
+        "US": 456,
         "AD": 3,
         "SV": 119,
         "UY": 458,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "CL": 1377,
-        "CN": 2,
+        "IR": 2,
+        "CL": 1384,
         "IT": 43,
-        "MX": 4210,
-        "CO": 739,
+        "MX": 4232,
+        "CO": 746,
         "GT": 159,
-        "ES": 1840,
-        "CR": 200,
-        "VE": 359,
+        "ES": 1842,
+        "CR": 202,
+        "VE": 362,
         "PA": 79,
-        "AR": 7295,
-        "GY": 2,
+        "AR": 7313,
         "CU": 110,
         "AU": 9,
-        "PE": 429,
+        "PE": 430,
         "TN": 4,
         "NI": 64,
         "PL": 5,
