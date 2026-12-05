@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:05:28.963Z",
+  "updated": "2026-12-05T23:11:18.249Z",
   "platforms": {
     "kick": null,
     "youtube": {
@@ -13,7 +13,7 @@
       "source": "api"
     },
     "instagram": {
-      "followers": 19413,
+      "followers": 19450,
       "videos": 10,
       "source": "api"
     },
@@ -31,74 +31,74 @@
       "id": "SQh6BILVWLU",
       "title": "Mandale este video a ese amigo que erra el gol con el arco vacío 😂⚽ #rocketleague #opengoal #rocketl",
       "published": "2026-12-05T15:04:15Z",
-      "views": 879,
-      "likes": 36
+      "views": 2674,
+      "likes": 96
     },
     {
       "id": "0-GAQf_MvwM",
       "title": "¿Tu amigo sufre de OPEN FOBIA? Este mapa es para él 😂 Arrobalo en los comentarios #rocketleague #rl",
       "published": "2026-12-04T21:02:17Z",
-      "views": 1416,
-      "likes": 20
+      "views": 1544,
+      "likes": 24
     },
     {
       "id": "HdI6Sq2gQsE",
       "title": "¿Intentás el half flip y te meten gol por tu culpa? Estos 3 errores lo arruinan 🔄 #rocketleague #hal",
       "published": "2026-12-04T15:59:58Z",
-      "views": 3124,
-      "likes": 102
+      "views": 3486,
+      "likes": 119
     },
     {
       "id": "CabQDSIxQJ4",
       "title": "Mecánicas inútiles que nadie te enseña en Rocket League 🚗💨 ¿Creen poder hacer el dos ruedas? #rocket",
       "published": "2026-12-03T21:56:55Z",
-      "views": 2325,
-      "likes": 100
+      "views": 2507,
+      "likes": 112
     },
     {
       "id": "iPeGBTwp804",
       "title": "El mejor mapa para practicar el dribbling 🔥 ¿Hasta qué punto llegarías? #rocketleague #rl #mapas #wo",
       "published": "2026-12-03T20:54:17Z",
-      "views": 8413,
+      "views": 8491,
       "likes": 250
     },
     {
       "id": "e1pvyG_btnI",
       "title": "¿Tu amigo te hizo un flip reset y no entendiste nada? Te lo explico en 3 simples pasos 👀🚀 #rocketlea",
       "published": "2026-12-03T15:52:18Z",
-      "views": 2395,
-      "likes": 122
+      "views": 2572,
+      "likes": 128
     },
     {
       "id": "G5AAjyH0Iwo",
       "title": "Si todos tus goles en Rocket League tuvieran que ser con una sola mecánica… ¿cuál decidirías? 🤔 Yo,",
       "published": "2026-12-02T21:48:33Z",
-      "views": 1934,
-      "likes": 58
+      "views": 1995,
+      "likes": 60
     },
     {
       "id": "2tKMhTeVgjo",
       "title": "¿Sos malo tirando al arco? Practicá la puntería con ANGRY BALLS 🐦 ¿Podrías hacer pleno de 3 estrella",
       "published": "2026-12-02T20:46:40Z",
-      "views": 6878,
-      "likes": 177
+      "views": 7003,
+      "likes": 182
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3507,
-        "18-24": 6400,
-        "25-34": 6884,
-        "35-44": 1503,
-        "45-54": 678,
-        "55-64": 150,
-        "65+": 172
+        "13-17": 3513,
+        "18-24": 6412,
+        "25-34": 6909,
+        "35-44": 1507,
+        "45-54": 676,
+        "55-64": 151,
+        "65+": 173
       },
       "gender": {
-        "F": 674,
-        "M": 13932,
-        "U": 4688
+        "F": 675,
+        "M": 13973,
+        "U": 4693
       },
       "country": {
         "DE": 7,
@@ -107,40 +107,40 @@
         "PT": 32,
         "JP": 3,
         "HN": 114,
-        "PY": 234,
+        "PY": 232,
         "DO": 85,
         "FR": 12,
-        "HU": 7,
+        "HU": 6,
         "BO": 85,
-        "BR": 100,
+        "BR": 101,
         "MA": 7,
         "DZ": 7,
         "ID": 4,
         "GB": 6,
         "CA": 21,
-        "EC": 304,
-        "US": 458,
-        "EG": 2,
+        "EC": 305,
+        "US": 461,
         "AD": 3,
-        "SV": 119,
-        "UY": 459,
+        "SV": 120,
+        "UY": 460,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
         "CL": 1390,
         "IT": 43,
-        "MX": 4253,
-        "CO": 748,
+        "MX": 4267,
+        "CO": 753,
         "GT": 160,
-        "ES": 1850,
-        "CR": 202,
-        "VE": 363,
-        "PA": 79,
-        "AR": 7338,
+        "ES": 1857,
+        "CR": 203,
+        "VE": 362,
+        "PA": 80,
+        "AR": 7354,
         "CU": 111,
-        "AT": 2,
+        "CW": 2,
         "AU": 10,
         "PE": 435,
+        "NG": 2,
         "TN": 4,
         "NI": 63,
         "PL": 5,
