@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05T07:30:02.772Z",
+  "updated": "2026-12-05T17:05:28.963Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9190537,
-      "videos": 724,
+      "views": 9199676,
+      "videos": 725,
       "source": "api"
     },
     "twitch": {
@@ -13,7 +13,7 @@
       "source": "api"
     },
     "instagram": {
-      "followers": 19408,
+      "followers": 19413,
       "videos": 10,
       "source": "api"
     },
@@ -28,60 +28,60 @@
   },
   "youtubeLatest": [
     {
+      "id": "SQh6BILVWLU",
+      "title": "Mandale este video a ese amigo que erra el gol con el arco vacío 😂⚽ #rocketleague #opengoal #rocketl",
+      "published": "2026-12-05T15:04:15Z",
+      "views": 879,
+      "likes": 36
+    },
+    {
       "id": "0-GAQf_MvwM",
       "title": "¿Tu amigo sufre de OPEN FOBIA? Este mapa es para él 😂 Arrobalo en los comentarios #rocketleague #rl",
       "published": "2026-12-04T21:02:17Z",
-      "views": 1284,
-      "likes": 13
+      "views": 1416,
+      "likes": 20
     },
     {
       "id": "HdI6Sq2gQsE",
       "title": "¿Intentás el half flip y te meten gol por tu culpa? Estos 3 errores lo arruinan 🔄 #rocketleague #hal",
       "published": "2026-12-04T15:59:58Z",
-      "views": 2541,
-      "likes": 76
+      "views": 3124,
+      "likes": 102
     },
     {
       "id": "CabQDSIxQJ4",
       "title": "Mecánicas inútiles que nadie te enseña en Rocket League 🚗💨 ¿Creen poder hacer el dos ruedas? #rocket",
       "published": "2026-12-03T21:56:55Z",
-      "views": 2174,
-      "likes": 84
+      "views": 2325,
+      "likes": 100
     },
     {
       "id": "iPeGBTwp804",
       "title": "El mejor mapa para practicar el dribbling 🔥 ¿Hasta qué punto llegarías? #rocketleague #rl #mapas #wo",
       "published": "2026-12-03T20:54:17Z",
-      "views": 8085,
-      "likes": 247
+      "views": 8413,
+      "likes": 250
     },
     {
       "id": "e1pvyG_btnI",
       "title": "¿Tu amigo te hizo un flip reset y no entendiste nada? Te lo explico en 3 simples pasos 👀🚀 #rocketlea",
       "published": "2026-12-03T15:52:18Z",
-      "views": 2261,
-      "likes": 112
+      "views": 2395,
+      "likes": 122
     },
     {
       "id": "G5AAjyH0Iwo",
       "title": "Si todos tus goles en Rocket League tuvieran que ser con una sola mecánica… ¿cuál decidirías? 🤔 Yo,",
       "published": "2026-12-02T21:48:33Z",
-      "views": 1894,
-      "likes": 55
+      "views": 1934,
+      "likes": 58
     },
     {
       "id": "2tKMhTeVgjo",
       "title": "¿Sos malo tirando al arco? Practicá la puntería con ANGRY BALLS 🐦 ¿Podrías hacer pleno de 3 estrella",
       "published": "2026-12-02T20:46:40Z",
-      "views": 6789,
-      "likes": 166
-    },
-    {
-      "id": "xTfmjJzqgxA",
-      "title": "¿No te sale el airdribbling? Estos son los 3 errores más comunes ⚽🚗 #rocketleague #dribbling #rocket",
-      "published": "2026-12-02T15:44:15Z",
-      "views": 7229,
-      "likes": 442
+      "views": 6878,
+      "likes": 177
     }
   ],
   "audience": {
