@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-07T07:52:19.750Z",
+  "updated": "2026-12-07T21:45:57.999Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9212114,
+      "views": 9225791,
       "videos": 726,
       "source": "api"
     },
     "twitch": {
-      "followers": 47714,
+      "followers": 47713,
       "source": "api"
     },
     "instagram": {
-      "followers": 19523,
+      "followers": 19545,
       "videos": 10,
       "source": "api"
     },
@@ -31,116 +31,116 @@
       "id": "EXD4IWu0RO4",
       "title": "¿Subís a la pared y tu amigo ya está esperando en el arco? Wall dash en 3 tomas ⚡ #rocketleague #wal",
       "published": "2026-12-06T15:07:28Z",
-      "views": 4694,
-      "likes": 50
+      "views": 5878,
+      "likes": 59
     },
     {
       "id": "SQh6BILVWLU",
       "title": "Mandale este video a ese amigo que erra el gol con el arco vacío 😂⚽ #rocketleague #opengoal #rocketl",
       "published": "2026-12-05T15:04:15Z",
-      "views": 9772,
-      "likes": 302
+      "views": 10553,
+      "likes": 325
     },
     {
       "id": "0-GAQf_MvwM",
       "title": "¿Tu amigo sufre de OPEN FOBIA? Este mapa es para él 😂 Arrobalo en los comentarios #rocketleague #rl",
       "published": "2026-12-04T21:02:17Z",
-      "views": 2244,
+      "views": 2319,
       "likes": 40
     },
     {
       "id": "HdI6Sq2gQsE",
       "title": "¿Intentás el half flip y te meten gol por tu culpa? Estos 3 errores lo arruinan 🔄 #rocketleague #hal",
       "published": "2026-12-04T15:59:58Z",
-      "views": 4666,
-      "likes": 158
+      "views": 4828,
+      "likes": 163
     },
     {
       "id": "CabQDSIxQJ4",
       "title": "Mecánicas inútiles que nadie te enseña en Rocket League 🚗💨 ¿Creen poder hacer el dos ruedas? #rocket",
       "published": "2026-12-03T21:56:55Z",
-      "views": 2985,
-      "likes": 141
+      "views": 3077,
+      "likes": 145
     },
     {
       "id": "iPeGBTwp804",
       "title": "El mejor mapa para practicar el dribbling 🔥 ¿Hasta qué punto llegarías? #rocketleague #rl #mapas #wo",
       "published": "2026-12-03T20:54:17Z",
-      "views": 8937,
-      "likes": 257
+      "views": 9018,
+      "likes": 258
     },
     {
       "id": "e1pvyG_btnI",
       "title": "¿Tu amigo te hizo un flip reset y no entendiste nada? Te lo explico en 3 simples pasos 👀🚀 #rocketlea",
       "published": "2026-12-03T15:52:18Z",
-      "views": 3011,
-      "likes": 151
+      "views": 3071,
+      "likes": 153
     },
     {
       "id": "G5AAjyH0Iwo",
       "title": "Si todos tus goles en Rocket League tuvieran que ser con una sola mecánica… ¿cuál decidirías? 🤔 Yo,",
       "published": "2026-12-02T21:48:33Z",
-      "views": 2101,
+      "views": 2107,
       "likes": 65
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3525,
-        "18-24": 6430,
-        "25-34": 6923,
-        "35-44": 1518,
-        "45-54": 681,
+        "13-17": 3542,
+        "18-24": 6435,
+        "25-34": 6953,
+        "35-44": 1527,
+        "45-54": 683,
         "55-64": 151,
         "65+": 173
       },
       "gender": {
         "F": 676,
-        "M": 14015,
-        "U": 4710
+        "M": 14064,
+        "U": 4724
       },
       "country": {
-        "DE": 7,
+        "DE": 8,
         "PR": 94,
-        "BE": 5,
+        "BE": 6,
         "PT": 32,
-        "JO": 2,
         "JP": 3,
         "HN": 116,
-        "PY": 233,
-        "DO": 85,
+        "PY": 235,
+        "DO": 87,
         "FR": 12,
         "HU": 6,
-        "BO": 85,
-        "BR": 102,
+        "BO": 87,
+        "SA": 2,
+        "BR": 101,
         "MA": 7,
         "DZ": 7,
         "ID": 4,
         "GB": 6,
+        "IE": 2,
         "CA": 21,
-        "EC": 306,
-        "US": 461,
-        "AD": 3,
-        "SV": 120,
-        "UY": 462,
+        "EC": 307,
+        "US": 463,
+        "SV": 121,
+        "UY": 463,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "CL": 1393,
+        "CL": 1399,
         "IT": 44,
-        "MX": 4289,
-        "CO": 753,
+        "MX": 4298,
+        "CO": 755,
         "GT": 160,
-        "ES": 1863,
-        "CR": 203,
-        "VE": 361,
-        "PA": 81,
-        "AR": 7370,
+        "ES": 1871,
+        "CR": 205,
+        "VE": 362,
+        "PA": 82,
+        "AR": 7389,
+        "GY": 2,
         "CU": 114,
-        "CW": 2,
         "AU": 10,
-        "PE": 436,
+        "PE": 440,
         "TN": 4,
         "NI": 63,
         "PL": 5,
