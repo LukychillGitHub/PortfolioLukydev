@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:15:27.504Z",
+  "updated": "2026-12-07T07:52:19.750Z",
   "platforms": {
     "kick": null,
     "youtube": {
@@ -13,7 +13,7 @@
       "source": "api"
     },
     "instagram": {
-      "followers": 19509,
+      "followers": 19523,
       "videos": 10,
       "source": "api"
     },
@@ -31,116 +31,116 @@
       "id": "EXD4IWu0RO4",
       "title": "¿Subís a la pared y tu amigo ya está esperando en el arco? Wall dash en 3 tomas ⚡ #rocketleague #wal",
       "published": "2026-12-06T15:07:28Z",
-      "views": 1803,
-      "likes": 33
+      "views": 4694,
+      "likes": 50
     },
     {
       "id": "SQh6BILVWLU",
       "title": "Mandale este video a ese amigo que erra el gol con el arco vacío 😂⚽ #rocketleague #opengoal #rocketl",
       "published": "2026-12-05T15:04:15Z",
-      "views": 8650,
-      "likes": 272
+      "views": 9772,
+      "likes": 302
     },
     {
       "id": "0-GAQf_MvwM",
       "title": "¿Tu amigo sufre de OPEN FOBIA? Este mapa es para él 😂 Arrobalo en los comentarios #rocketleague #rl",
       "published": "2026-12-04T21:02:17Z",
-      "views": 2161,
-      "likes": 37
+      "views": 2244,
+      "likes": 40
     },
     {
       "id": "HdI6Sq2gQsE",
       "title": "¿Intentás el half flip y te meten gol por tu culpa? Estos 3 errores lo arruinan 🔄 #rocketleague #hal",
       "published": "2026-12-04T15:59:58Z",
-      "views": 4576,
-      "likes": 151
+      "views": 4666,
+      "likes": 158
     },
     {
       "id": "CabQDSIxQJ4",
       "title": "Mecánicas inútiles que nadie te enseña en Rocket League 🚗💨 ¿Creen poder hacer el dos ruedas? #rocket",
       "published": "2026-12-03T21:56:55Z",
-      "views": 2899,
-      "likes": 137
+      "views": 2985,
+      "likes": 141
     },
     {
       "id": "iPeGBTwp804",
       "title": "El mejor mapa para practicar el dribbling 🔥 ¿Hasta qué punto llegarías? #rocketleague #rl #mapas #wo",
       "published": "2026-12-03T20:54:17Z",
-      "views": 8848,
-      "likes": 255
+      "views": 8937,
+      "likes": 257
     },
     {
       "id": "e1pvyG_btnI",
       "title": "¿Tu amigo te hizo un flip reset y no entendiste nada? Te lo explico en 3 simples pasos 👀🚀 #rocketlea",
       "published": "2026-12-03T15:52:18Z",
-      "views": 2928,
-      "likes": 146
+      "views": 3011,
+      "likes": 151
     },
     {
       "id": "G5AAjyH0Iwo",
       "title": "Si todos tus goles en Rocket League tuvieran que ser con una sola mecánica… ¿cuál decidirías? 🤔 Yo,",
       "published": "2026-12-02T21:48:33Z",
-      "views": 2082,
+      "views": 2101,
       "likes": 65
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3513,
-        "18-24": 6412,
-        "25-34": 6909,
-        "35-44": 1507,
-        "45-54": 676,
+        "13-17": 3525,
+        "18-24": 6430,
+        "25-34": 6923,
+        "35-44": 1518,
+        "45-54": 681,
         "55-64": 151,
         "65+": 173
       },
       "gender": {
-        "F": 675,
-        "M": 13973,
-        "U": 4693
+        "F": 676,
+        "M": 14015,
+        "U": 4710
       },
       "country": {
         "DE": 7,
-        "PR": 93,
+        "PR": 94,
         "BE": 5,
         "PT": 32,
+        "JO": 2,
         "JP": 3,
-        "HN": 114,
-        "PY": 232,
+        "HN": 116,
+        "PY": 233,
         "DO": 85,
         "FR": 12,
         "HU": 6,
         "BO": 85,
-        "BR": 101,
+        "BR": 102,
         "MA": 7,
         "DZ": 7,
         "ID": 4,
         "GB": 6,
         "CA": 21,
-        "EC": 305,
+        "EC": 306,
         "US": 461,
         "AD": 3,
         "SV": 120,
-        "UY": 460,
+        "UY": 462,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "CL": 1390,
-        "IT": 43,
-        "MX": 4267,
+        "CL": 1393,
+        "IT": 44,
+        "MX": 4289,
         "CO": 753,
         "GT": 160,
-        "ES": 1857,
+        "ES": 1863,
         "CR": 203,
-        "VE": 362,
-        "PA": 80,
-        "AR": 7354,
-        "CU": 111,
+        "VE": 361,
+        "PA": 81,
+        "AR": 7370,
+        "CU": 114,
         "CW": 2,
         "AU": 10,
-        "PE": 435,
-        "NG": 2,
+        "PE": 436,
         "TN": 4,
         "NI": 63,
         "PL": 5,
