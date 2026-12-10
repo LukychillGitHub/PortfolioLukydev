@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-09T20:39:27.632Z",
+  "updated": "2026-12-10T09:27:00.435Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
       "views": 9234526,
-      "videos": 730,
+      "videos": 732,
       "source": "api"
     },
     "twitch": {
-      "followers": 47712,
+      "followers": 47710,
       "source": "api"
     },
     "instagram": {
-      "followers": 19575,
+      "followers": 19582,
       "videos": 10,
       "source": "api"
     },
@@ -28,77 +28,77 @@
   },
   "youtubeLatest": [
     {
+      "id": "psQqr4OpimU",
+      "title": "🏆 ¿Qué IA hizo el mejor VALORANT? Vos elegís #valorant #ia #chatgpt #gemini #claude #gaming #parati",
+      "published": "2026-12-10T02:18:43Z",
+      "views": 731,
+      "likes": 15
+    },
+    {
+      "id": "gJuLSMoKqoI",
+      "title": "⏱️ Claude tardó 1 hora y media en crear VALORANT… ¿valió la pena? #valorant #claude #ia #gaming #fps",
+      "published": "2026-12-09T23:17:10Z",
+      "views": 952,
+      "likes": 15
+    },
+    {
       "id": "1_HoY6VLJmo",
       "title": "😳 Le pedí a ChatGPT que cree VALORANT y es VALORANT, literalmente #valorant #chatgpt #ia #gaming #fp",
       "published": "2026-12-09T19:16:01Z",
-      "views": 85,
-      "likes": 2
+      "views": 862,
+      "likes": 12
     },
     {
       "id": "avYCZ-Sx2Mw",
       "title": "💀 Gemini creó VALORANT… y me mató un bot #valorant #gemini #ia #gaming #fps #valorantclips #parati",
       "published": "2026-12-09T15:14:25Z",
-      "views": 185,
-      "likes": 4
+      "views": 393,
+      "likes": 6
     },
     {
       "id": "1etFwg0x-GU",
       "title": "🤖 Le pedí a 3 IAs que me creen VALORANT desde cero… ¿cuál ganó? #valorant #ia #chatgpt #gemini #clau",
       "published": "2026-12-09T10:13:06Z",
-      "views": 491,
-      "likes": 9
+      "views": 907,
+      "likes": 12
     },
     {
       "id": "ZbvELdEZgQc",
       "title": "ChatGPT vs Gemini vs Claude: Crean VALORANT desde CERO",
       "published": "2026-12-09T09:49:47Z",
-      "views": 80,
-      "likes": 2
+      "views": 964,
+      "likes": 12
     },
     {
       "id": "EXD4IWu0RO4",
       "title": "¿Subís a la pared y tu amigo ya está esperando en el arco? Wall dash en 3 tomas ⚡ #rocketleague #wal",
       "published": "2026-12-06T15:07:28Z",
-      "views": 6777,
+      "views": 6794,
       "likes": 61
     },
     {
       "id": "SQh6BILVWLU",
       "title": "Mandale este video a ese amigo que erra el gol con el arco vacío 😂⚽ #rocketleague #opengoal #rocketl",
       "published": "2026-12-05T15:04:15Z",
-      "views": 11669,
+      "views": 11719,
       "likes": 360
-    },
-    {
-      "id": "0-GAQf_MvwM",
-      "title": "¿Tu amigo sufre de OPEN FOBIA? Este mapa es para él 😂 Arrobalo en los comentarios #rocketleague #rl",
-      "published": "2026-12-04T21:02:17Z",
-      "views": 2408,
-      "likes": 43
-    },
-    {
-      "id": "HdI6Sq2gQsE",
-      "title": "¿Intentás el half flip y te meten gol por tu culpa? Estos 3 errores lo arruinan 🔄 #rocketleague #hal",
-      "published": "2026-12-04T15:59:58Z",
-      "views": 4954,
-      "likes": 169
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3550,
-        "18-24": 6439,
-        "25-34": 6969,
-        "35-44": 1527,
-        "45-54": 683,
-        "55-64": 150,
+        "13-17": 3552,
+        "18-24": 6460,
+        "25-34": 6967,
+        "35-44": 1530,
+        "45-54": 685,
+        "55-64": 149,
         "65+": 172
       },
       "gender": {
         "F": 675,
-        "M": 14090,
-        "U": 4725
+        "M": 14109,
+        "U": 4731
       },
       "country": {
         "DE": 8,
@@ -111,36 +111,36 @@
         "DO": 87,
         "FR": 12,
         "HU": 6,
-        "BO": 87,
+        "BO": 86,
         "BR": 102,
         "MA": 7,
         "DZ": 7,
         "ID": 4,
         "GB": 6,
+        "OM": 2,
         "CA": 21,
-        "EC": 306,
-        "US": 461,
-        "EG": 2,
+        "EC": 307,
+        "US": 463,
+        "AD": 3,
         "SV": 121,
         "UY": 464,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "IR": 2,
-        "CL": 1401,
-        "IT": 44,
-        "MX": 4308,
-        "CO": 757,
-        "GT": 161,
-        "ES": 1873,
-        "CR": 207,
+        "CL": 1400,
+        "IT": 45,
+        "MX": 4306,
+        "KW": 2,
+        "CO": 761,
+        "GT": 162,
+        "ES": 1879,
+        "CR": 208,
         "VE": 362,
         "PA": 81,
-        "AR": 7398,
+        "AR": 7409,
         "CU": 115,
-        "CW": 2,
         "AU": 10,
-        "PE": 438,
+        "PE": 439,
         "TN": 4,
         "NI": 63,
         "PL": 5,
