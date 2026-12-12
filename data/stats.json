@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-11T20:44:13.040Z",
+  "updated": "2026-12-12T10:59:19.570Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9257233,
-      "videos": 734,
+      "views": 9262835,
+      "videos": 735,
       "source": "api"
     },
     "twitch": {
-      "followers": 47710,
+      "followers": 47709,
       "source": "api"
     },
     "instagram": {
-      "followers": 19665,
+      "followers": 19692,
       "videos": 10,
       "source": "api"
     },
@@ -28,77 +28,77 @@
   },
   "youtubeLatest": [
     {
+      "id": "o3LWyqB6PKk",
+      "title": "Le pedí a 3 IAs que me hagan el FIFA… ¡y tienen VAR!",
+      "published": "2026-12-12T10:00:20Z",
+      "views": 7,
+      "likes": 0
+    },
+    {
       "id": "AZH4QTHaPQY",
       "title": "¿Se te va la pelota al aire y no sabés cómo rematarla? Aprendé el FLIP RESET en 3 pasos 🚀 #rocketlea",
       "published": "2026-12-11T11:25:01Z",
-      "views": 1256,
-      "likes": 55
+      "views": 1857,
+      "likes": 93
     },
     {
       "id": "KzkWKFE9aMU",
       "title": "¿Se te cae la pelota en la pared y no sabés cómo terminar la jugada? Aprendé el POGO en 3 pasos 🚀 #r",
       "published": "2026-12-10T10:22:00Z",
-      "views": 1227,
-      "likes": 44
+      "views": 1247,
+      "likes": 45
     },
     {
       "id": "psQqr4OpimU",
       "title": "🏆 ¿Qué IA hizo el mejor VALORANT? Vos elegís #valorant #ia #chatgpt #gemini #claude #gaming #parati",
       "published": "2026-12-10T02:18:43Z",
-      "views": 987,
+      "views": 1001,
       "likes": 18
     },
     {
       "id": "gJuLSMoKqoI",
       "title": "⏱️ Claude tardó 1 hora y media en crear VALORANT… ¿valió la pena? #valorant #claude #ia #gaming #fps",
       "published": "2026-12-09T23:17:10Z",
-      "views": 1054,
+      "views": 1057,
       "likes": 15
     },
     {
       "id": "1_HoY6VLJmo",
       "title": "😳 Le pedí a ChatGPT que cree VALORANT y es VALORANT, literalmente #valorant #chatgpt #ia #gaming #fp",
       "published": "2026-12-09T19:16:01Z",
-      "views": 1006,
+      "views": 1020,
       "likes": 14
     },
     {
       "id": "avYCZ-Sx2Mw",
       "title": "💀 Gemini creó VALORANT… y me mató un bot #valorant #gemini #ia #gaming #fps #valorantclips #parati",
       "published": "2026-12-09T15:14:25Z",
-      "views": 921,
+      "views": 922,
       "likes": 7
     },
     {
       "id": "1etFwg0x-GU",
       "title": "🤖 Le pedí a 3 IAs que me creen VALORANT desde cero… ¿cuál ganó? #valorant #ia #chatgpt #gemini #clau",
       "published": "2026-12-09T10:13:06Z",
-      "views": 1016,
+      "views": 1027,
       "likes": 15
-    },
-    {
-      "id": "ZbvELdEZgQc",
-      "title": "ChatGPT vs Gemini vs Claude: Crean VALORANT desde CERO",
-      "published": "2026-12-09T09:49:47Z",
-      "views": 16694,
-      "likes": 69
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3554,
-        "18-24": 6458,
-        "25-34": 6976,
-        "35-44": 1531,
+        "13-17": 3566,
+        "18-24": 6476,
+        "25-34": 6990,
+        "35-44": 1542,
         "45-54": 685,
-        "55-64": 149,
+        "55-64": 151,
         "65+": 172
       },
       "gender": {
-        "F": 674,
-        "M": 14114,
-        "U": 4737
+        "F": 671,
+        "M": 14155,
+        "U": 4756
       },
       "country": {
         "DE": 8,
@@ -107,9 +107,9 @@
         "PT": 32,
         "JP": 3,
         "HN": 117,
-        "PY": 235,
+        "PY": 234,
         "DO": 87,
-        "FR": 12,
+        "FR": 13,
         "HU": 6,
         "BO": 86,
         "BR": 102,
@@ -118,26 +118,26 @@
         "ID": 4,
         "GB": 6,
         "CA": 21,
-        "EC": 307,
-        "US": 463,
+        "EC": 306,
+        "US": 464,
         "AD": 3,
-        "SV": 121,
-        "UY": 462,
+        "SV": 122,
+        "UY": 463,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "IR": 2,
-        "CL": 1400,
+        "CL": 1404,
         "IT": 45,
-        "MX": 4309,
-        "CO": 758,
-        "GT": 162,
-        "ES": 1884,
+        "MX": 4321,
+        "CO": 764,
+        "GT": 165,
+        "ES": 1890,
         "CR": 208,
-        "VE": 362,
+        "VE": 365,
         "PA": 81,
-        "AR": 7411,
+        "AR": 7432,
         "CU": 116,
+        "AT": 2,
         "AU": 10,
         "PE": 442,
         "CZ": 3,
