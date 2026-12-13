@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-12T10:59:19.570Z",
+  "updated": "2026-12-13T02:46:42.984Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9262835,
-      "videos": 735,
+      "views": 9275495,
+      "videos": 741,
       "source": "api"
     },
     "twitch": {
-      "followers": 47709,
+      "followers": 47708,
       "source": "api"
     },
     "instagram": {
-      "followers": 19692,
+      "followers": 19709,
       "videos": 10,
       "source": "api"
     },
@@ -28,60 +28,60 @@
   },
   "youtubeLatest": [
     {
+      "id": "1ke0jZi-RhI",
+      "title": "Gemini, ChatGPT o Claude: ¿qué IA hizo el mejor FIFA? Comentalo 👇⚽ Video completo en mi canal (link",
+      "published": "2026-12-13T00:36:07Z",
+      "views": 744,
+      "likes": 6
+    },
+    {
+      "id": "QJ8257BV-Tc",
+      "title": "Claude tardó 2 horas en crear el FIFA… ¿valió la pena? ⏱️⚽ Video completo en mi canal (link en la bi",
+      "published": "2026-12-12T22:35:02Z",
+      "views": 868,
+      "likes": 4
+    },
+    {
+      "id": "aa-hsDSkf28",
+      "title": "El FIFA que me hizo ChatGPT tiene hasta VAR 🤯⚽ Video completo en mi canal (link en la bio). #ia #fif",
+      "published": "2026-12-12T18:33:37Z",
+      "views": 1070,
+      "likes": 14
+    },
+    {
+      "id": "o3YZXnyxtsU",
+      "title": "Gemini me hizo un FIFA… y el referee está recomprado 😂⚽ Video completo en mi canal (link en la bio).",
+      "published": "2026-12-12T16:31:21Z",
+      "views": 903,
+      "likes": 16
+    },
+    {
+      "id": "6wJ8M0Rwbw8",
+      "title": "Le pedí a 3 IAs que me recreen el FIFA con un solo prompt ⚽🤖 ¿Cuál lo hizo mejor? Video completo en",
+      "published": "2026-12-12T11:29:50Z",
+      "views": 1069,
+      "likes": 14
+    },
+    {
+      "id": "EBGfyq9Mj3g",
+      "title": "\"Luky, ¿conocés a uuest y sus mapas imposibles?\" Metí el gol imposible 😳 ¿En cuántos intentos lo met",
+      "published": "2026-12-12T11:28:45Z",
+      "views": 2029,
+      "likes": 38
+    },
+    {
       "id": "o3LWyqB6PKk",
       "title": "Le pedí a 3 IAs que me hagan el FIFA… ¡y tienen VAR!",
       "published": "2026-12-12T10:00:20Z",
-      "views": 7,
-      "likes": 0
+      "views": 60,
+      "likes": 4
     },
     {
       "id": "AZH4QTHaPQY",
       "title": "¿Se te va la pelota al aire y no sabés cómo rematarla? Aprendé el FLIP RESET en 3 pasos 🚀 #rocketlea",
       "published": "2026-12-11T11:25:01Z",
-      "views": 1857,
-      "likes": 93
-    },
-    {
-      "id": "KzkWKFE9aMU",
-      "title": "¿Se te cae la pelota en la pared y no sabés cómo terminar la jugada? Aprendé el POGO en 3 pasos 🚀 #r",
-      "published": "2026-12-10T10:22:00Z",
-      "views": 1247,
-      "likes": 45
-    },
-    {
-      "id": "psQqr4OpimU",
-      "title": "🏆 ¿Qué IA hizo el mejor VALORANT? Vos elegís #valorant #ia #chatgpt #gemini #claude #gaming #parati",
-      "published": "2026-12-10T02:18:43Z",
-      "views": 1001,
-      "likes": 18
-    },
-    {
-      "id": "gJuLSMoKqoI",
-      "title": "⏱️ Claude tardó 1 hora y media en crear VALORANT… ¿valió la pena? #valorant #claude #ia #gaming #fps",
-      "published": "2026-12-09T23:17:10Z",
-      "views": 1057,
-      "likes": 15
-    },
-    {
-      "id": "1_HoY6VLJmo",
-      "title": "😳 Le pedí a ChatGPT que cree VALORANT y es VALORANT, literalmente #valorant #chatgpt #ia #gaming #fp",
-      "published": "2026-12-09T19:16:01Z",
-      "views": 1020,
-      "likes": 14
-    },
-    {
-      "id": "avYCZ-Sx2Mw",
-      "title": "💀 Gemini creó VALORANT… y me mató un bot #valorant #gemini #ia #gaming #fps #valorantclips #parati",
-      "published": "2026-12-09T15:14:25Z",
-      "views": 922,
-      "likes": 7
-    },
-    {
-      "id": "1etFwg0x-GU",
-      "title": "🤖 Le pedí a 3 IAs que me creen VALORANT desde cero… ¿cuál ganó? #valorant #ia #chatgpt #gemini #clau",
-      "published": "2026-12-09T10:13:06Z",
-      "views": 1027,
-      "likes": 15
+      "views": 2484,
+      "likes": 135
     }
   ],
   "audience": {
