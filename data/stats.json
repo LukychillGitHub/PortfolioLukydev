@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-16T12:17:30.325Z",
+  "updated": "2026-12-16T21:39:54.100Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9302621,
-      "videos": 745,
+      "views": 9306926,
+      "videos": 747,
       "source": "api"
     },
     "twitch": {
-      "followers": 47709,
+      "followers": 47707,
       "source": "api"
     },
     "instagram": {
-      "followers": 19929,
+      "followers": 19973,
       "videos": 10,
       "source": "api"
     },
@@ -28,85 +28,85 @@
   },
   "youtubeLatest": [
     {
+      "id": "nLnCD2A-rRc",
+      "title": "Título exclusivo y oculto de la Season 25 👀 Hay que hacer 6 flip resets en un partido… yo le metí 15",
+      "published": "2026-12-16T20:54:43Z",
+      "views": 11,
+      "likes": 1
+    },
+    {
+      "id": "HqqNkiQy3F8",
+      "title": "¿Cómo hago para que la pelota quede pegada al auto? Mi AIR DRIBBLING en 3 pasos 🚀 #rocketleague #air",
+      "published": "2026-12-16T13:51:23Z",
+      "views": 1316,
+      "likes": 26
+    },
+    {
       "id": "0eRQYKa-v8A",
       "title": "Llegó la SEASON 25 de Rocket League 🔥 Te muestro todo lo nuevo: coronas, aros, Rocket Pass y tienda",
       "published": "2026-12-15T16:46:54Z",
-      "views": 1718,
-      "likes": 29
+      "views": 2119,
+      "likes": 32
     },
     {
       "id": "CBqKJEPmolA",
       "title": "\"Luky, tengo 20 amigos y queremos jugar un 11 contra 11\" ⚽ Existe este mapa... ¿Debería estar en Roc",
       "published": "2026-12-15T10:45:44Z",
-      "views": 1251,
-      "likes": 38
+      "views": 1292,
+      "likes": 40
     },
     {
       "id": "SmQefi50Wq0",
       "title": "\"Luky, quiero practicar la precisión en los pinch\" 🎯 Este mapa te deja el arco cada vez más chico...",
       "published": "2026-12-14T10:42:10Z",
-      "views": 3163,
-      "likes": 44
+      "views": 3217,
+      "likes": 45
     },
     {
       "id": "lEeRXbfLvfM",
       "title": "\"Luky, ¿hay un mapa de aros de Minecraft?\" Sorpresivamente, sí 🤯 ¿Jugarían mapas así en Rocket Leagu",
       "published": "2026-12-13T10:38:24Z",
-      "views": 2429,
-      "likes": 47
+      "views": 2469,
+      "likes": 49
     },
     {
       "id": "1ke0jZi-RhI",
       "title": "Gemini, ChatGPT o Claude: ¿qué IA hizo el mejor FIFA? Comentalo 👇⚽ Video completo en mi canal (link",
       "published": "2026-12-13T00:36:07Z",
-      "views": 1084,
+      "views": 1085,
       "likes": 5
     },
     {
       "id": "QJ8257BV-Tc",
       "title": "Claude tardó 2 horas en crear el FIFA… ¿valió la pena? ⏱️⚽ Video completo en mi canal (link en la bi",
       "published": "2026-12-12T22:35:02Z",
-      "views": 1052,
+      "views": 1055,
       "likes": 8
-    },
-    {
-      "id": "aa-hsDSkf28",
-      "title": "El FIFA que me hizo ChatGPT tiene hasta VAR 🤯⚽ Video completo en mi canal (link en la bio). #ia #fif",
-      "published": "2026-12-12T18:33:37Z",
-      "views": 1348,
-      "likes": 17
-    },
-    {
-      "id": "o3YZXnyxtsU",
-      "title": "Gemini me hizo un FIFA… y el referee está recomprado 😂⚽ Video completo en mi canal (link en la bio).",
-      "published": "2026-12-12T16:31:21Z",
-      "views": 1032,
-      "likes": 17
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3607,
-        "18-24": 6509,
-        "25-34": 7047,
-        "35-44": 1558,
-        "45-54": 693,
+        "13-17": 3621,
+        "18-24": 6555,
+        "25-34": 7079,
+        "35-44": 1572,
+        "45-54": 700,
         "55-64": 152,
-        "65+": 172
+        "65+": 173
       },
       "gender": {
         "F": 682,
-        "M": 14264,
-        "U": 4792
+        "M": 14351,
+        "U": 4819
       },
       "country": {
         "DE": 8,
-        "PR": 96,
+        "PR": 98,
         "BE": 6,
         "PT": 32,
         "JP": 3,
-        "HN": 118,
+        "HN": 119,
         "PY": 236,
         "DO": 88,
         "FR": 14,
@@ -116,36 +116,36 @@
         "MA": 7,
         "DZ": 8,
         "ID": 4,
-        "GB": 6,
+        "GB": 5,
         "OM": 3,
         "CA": 21,
-        "EC": 307,
-        "US": 469,
+        "EC": 310,
+        "US": 472,
         "AD": 3,
-        "SV": 122,
-        "UY": 465,
+        "SV": 123,
+        "UY": 464,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "CL": 1417,
+        "CL": 1424,
         "IT": 45,
-        "MX": 4364,
-        "CO": 770,
-        "GT": 165,
-        "ES": 1908,
-        "CR": 211,
-        "VE": 365,
-        "PA": 81,
-        "AR": 7488,
+        "MX": 4390,
+        "CO": 778,
+        "GT": 166,
+        "ES": 1917,
+        "CR": 213,
+        "VE": 366,
+        "PA": 84,
+        "AR": 7537,
         "CU": 115,
         "AU": 10,
-        "PE": 444,
+        "PE": 445,
         "CZ": 3,
         "TN": 4,
         "NI": 62,
         "PL": 5,
         "RO": 3,
-        "TR": 6
+        "TR": 5
       }
     },
     "youtube": {
