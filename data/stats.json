@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-17T09:38:14.506Z",
+  "updated": "2026-12-17T16:28:07.232Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
       "views": 9312085,
-      "videos": 748,
+      "videos": 749,
       "source": "api"
     },
     "twitch": {
-      "followers": 47706,
+      "followers": 47705,
       "source": "api"
     },
     "instagram": {
-      "followers": 20006,
+      "followers": 20022,
       "videos": 10,
       "source": "api"
     },
@@ -28,32 +28,39 @@
   },
   "youtubeLatest": [
     {
+      "id": "djMkEQCWtmE",
+      "title": "¿Te cuesta agarrar el flip reset? Te enseño cómo lo agarro yo en 3 simples pasos 🚀 #rocketleague #fl",
+      "published": "2026-12-17T13:58:52Z",
+      "views": 687,
+      "likes": 12
+    },
+    {
       "id": "T9_EgVmdzLg",
       "title": "Así grabé este video 👇 y así lo editó mi IA 👆 Yo solo grabé. Cortes, subtítulos, zooms y sonidos los",
       "published": "2026-12-17T00:56:37Z",
-      "views": 850,
-      "likes": 11
+      "views": 851,
+      "likes": 12
     },
     {
       "id": "nLnCD2A-rRc",
       "title": "Título exclusivo y oculto de la Season 25 👀 Hay que hacer 6 flip resets en un partido… yo le metí 15",
       "published": "2026-12-16T20:54:43Z",
-      "views": 1191,
-      "likes": 44
+      "views": 1378,
+      "likes": 63
     },
     {
       "id": "HqqNkiQy3F8",
       "title": "¿Cómo hago para que la pelota quede pegada al auto? Mi AIR DRIBBLING en 3 pasos 🚀 #rocketleague #air",
       "published": "2026-12-16T13:51:23Z",
-      "views": 1816,
-      "likes": 54
+      "views": 1996,
+      "likes": 65
     },
     {
       "id": "0eRQYKa-v8A",
       "title": "Llegó la SEASON 25 de Rocket League 🔥 Te muestro todo lo nuevo: coronas, aros, Rocket Pass y tienda",
       "published": "2026-12-15T16:46:54Z",
-      "views": 2455,
-      "likes": 36
+      "views": 2590,
+      "likes": 38
     },
     {
       "id": "CBqKJEPmolA",
@@ -66,22 +73,15 @@
       "id": "SmQefi50Wq0",
       "title": "\"Luky, quiero practicar la precisión en los pinch\" 🎯 Este mapa te deja el arco cada vez más chico...",
       "published": "2026-12-14T10:42:10Z",
-      "views": 3277,
-      "likes": 50
+      "views": 3289,
+      "likes": 51
     },
     {
       "id": "lEeRXbfLvfM",
       "title": "\"Luky, ¿hay un mapa de aros de Minecraft?\" Sorpresivamente, sí 🤯 ¿Jugarían mapas así en Rocket Leagu",
       "published": "2026-12-13T10:38:24Z",
-      "views": 2504,
+      "views": 2520,
       "likes": 50
-    },
-    {
-      "id": "1ke0jZi-RhI",
-      "title": "Gemini, ChatGPT o Claude: ¿qué IA hizo el mejor FIFA? Comentalo 👇⚽ Video completo en mi canal (link",
-      "published": "2026-12-13T00:36:07Z",
-      "views": 1090,
-      "likes": 6
     }
   ],
   "audience": {
