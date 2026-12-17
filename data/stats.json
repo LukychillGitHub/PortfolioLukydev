@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-17T16:28:07.232Z",
+  "updated": "2026-12-17T21:08:29.873Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9312085,
+      "views": 9317357,
       "videos": 749,
       "source": "api"
     },
     "twitch": {
-      "followers": 47705,
+      "followers": 47706,
       "source": "api"
     },
     "instagram": {
-      "followers": 20022,
+      "followers": 20038,
       "videos": 10,
       "source": "api"
     },
@@ -31,74 +31,74 @@
       "id": "djMkEQCWtmE",
       "title": "¿Te cuesta agarrar el flip reset? Te enseño cómo lo agarro yo en 3 simples pasos 🚀 #rocketleague #fl",
       "published": "2026-12-17T13:58:52Z",
-      "views": 687,
-      "likes": 12
+      "views": 1202,
+      "likes": 42
     },
     {
       "id": "T9_EgVmdzLg",
       "title": "Así grabé este video 👇 y así lo editó mi IA 👆 Yo solo grabé. Cortes, subtítulos, zooms y sonidos los",
       "published": "2026-12-17T00:56:37Z",
-      "views": 851,
+      "views": 856,
       "likes": 12
     },
     {
       "id": "nLnCD2A-rRc",
       "title": "Título exclusivo y oculto de la Season 25 👀 Hay que hacer 6 flip resets en un partido… yo le metí 15",
       "published": "2026-12-16T20:54:43Z",
-      "views": 1378,
-      "likes": 63
+      "views": 1605,
+      "likes": 70
     },
     {
       "id": "HqqNkiQy3F8",
       "title": "¿Cómo hago para que la pelota quede pegada al auto? Mi AIR DRIBBLING en 3 pasos 🚀 #rocketleague #air",
       "published": "2026-12-16T13:51:23Z",
-      "views": 1996,
-      "likes": 65
+      "views": 2173,
+      "likes": 75
     },
     {
       "id": "0eRQYKa-v8A",
       "title": "Llegó la SEASON 25 de Rocket League 🔥 Te muestro todo lo nuevo: coronas, aros, Rocket Pass y tienda",
       "published": "2026-12-15T16:46:54Z",
-      "views": 2590,
-      "likes": 38
+      "views": 2760,
+      "likes": 39
     },
     {
       "id": "CBqKJEPmolA",
       "title": "\"Luky, tengo 20 amigos y queremos jugar un 11 contra 11\" ⚽ Existe este mapa... ¿Debería estar en Roc",
       "published": "2026-12-15T10:45:44Z",
-      "views": 1326,
+      "views": 1329,
       "likes": 42
     },
     {
       "id": "SmQefi50Wq0",
       "title": "\"Luky, quiero practicar la precisión en los pinch\" 🎯 Este mapa te deja el arco cada vez más chico...",
       "published": "2026-12-14T10:42:10Z",
-      "views": 3289,
+      "views": 3300,
       "likes": 51
     },
     {
       "id": "lEeRXbfLvfM",
       "title": "\"Luky, ¿hay un mapa de aros de Minecraft?\" Sorpresivamente, sí 🤯 ¿Jugarían mapas así en Rocket Leagu",
       "published": "2026-12-13T10:38:24Z",
-      "views": 2520,
+      "views": 2526,
       "likes": 50
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3621,
-        "18-24": 6555,
-        "25-34": 7079,
-        "35-44": 1572,
-        "45-54": 700,
-        "55-64": 152,
-        "65+": 173
+        "13-17": 3634,
+        "18-24": 6581,
+        "25-34": 7117,
+        "35-44": 1580,
+        "45-54": 704,
+        "55-64": 153,
+        "65+": 176
       },
       "gender": {
-        "F": 682,
-        "M": 14351,
-        "U": 4819
+        "F": 685,
+        "M": 14425,
+        "U": 4835
       },
       "country": {
         "DE": 8,
@@ -108,7 +108,7 @@
         "JP": 3,
         "HN": 119,
         "PY": 236,
-        "DO": 88,
+        "DO": 89,
         "FR": 14,
         "HU": 6,
         "BO": 85,
@@ -119,33 +119,33 @@
         "GB": 5,
         "OM": 3,
         "CA": 21,
-        "EC": 310,
-        "US": 472,
-        "AD": 3,
+        "EC": 316,
+        "US": 473,
+        "AD": 4,
         "SV": 123,
-        "UY": 464,
+        "UY": 467,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "CL": 1424,
+        "CL": 1440,
         "IT": 45,
-        "MX": 4390,
-        "CO": 778,
-        "GT": 166,
-        "ES": 1917,
-        "CR": 213,
-        "VE": 366,
+        "MX": 4405,
+        "CO": 786,
+        "GT": 167,
+        "ES": 1929,
+        "CR": 212,
+        "VE": 369,
         "PA": 84,
-        "AR": 7537,
+        "AR": 7563,
         "CU": 115,
         "AU": 10,
-        "PE": 445,
+        "PE": 446,
         "CZ": 3,
         "TN": 4,
         "NI": 62,
         "PL": 5,
         "RO": 3,
-        "TR": 5
+        "TR": 4
       }
     },
     "youtube": {
