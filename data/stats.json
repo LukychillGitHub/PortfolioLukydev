@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:41:15.044Z",
+  "updated": "2026-12-18T23:35:58.789Z",
   "platforms": {
     "kick": null,
     "youtube": {
@@ -13,7 +13,7 @@
       "source": "api"
     },
     "instagram": {
-      "followers": 20128,
+      "followers": 20142,
       "videos": 10,
       "source": "api"
     },
@@ -31,83 +31,83 @@
       "id": "yN1ZhbvWRZY",
       "title": "¿No te sale el chain dash? Te enseño a encadenar wavedash sin usar turbo en 3 pasos 🚀 #rocketleague",
       "published": "2026-12-18T14:01:56Z",
-      "views": 1241,
-      "likes": 40
+      "views": 1573,
+      "likes": 67
     },
     {
       "id": "djMkEQCWtmE",
       "title": "¿Te cuesta agarrar el flip reset? Te enseño cómo lo agarro yo en 3 simples pasos 🚀 #rocketleague #fl",
       "published": "2026-12-17T13:58:52Z",
-      "views": 2794,
-      "likes": 107
+      "views": 3148,
+      "likes": 118
     },
     {
       "id": "T9_EgVmdzLg",
       "title": "Así grabé este video 👇 y así lo editó mi IA 👆 Yo solo grabé. Cortes, subtítulos, zooms y sonidos los",
       "published": "2026-12-17T00:56:37Z",
-      "views": 1002,
+      "views": 1008,
       "likes": 16
     },
     {
       "id": "nLnCD2A-rRc",
       "title": "Título exclusivo y oculto de la Season 25 👀 Hay que hacer 6 flip resets en un partido… yo le metí 15",
       "published": "2026-12-16T20:54:43Z",
-      "views": 2089,
-      "likes": 105
+      "views": 2212,
+      "likes": 111
     },
     {
       "id": "HqqNkiQy3F8",
       "title": "¿Cómo hago para que la pelota quede pegada al auto? Mi AIR DRIBBLING en 3 pasos 🚀 #rocketleague #air",
       "published": "2026-12-16T13:51:23Z",
-      "views": 2667,
-      "likes": 104
+      "views": 2793,
+      "likes": 110
     },
     {
       "id": "0eRQYKa-v8A",
       "title": "Llegó la SEASON 25 de Rocket League 🔥 Te muestro todo lo nuevo: coronas, aros, Rocket Pass y tienda",
       "published": "2026-12-15T16:46:54Z",
-      "views": 3239,
+      "views": 3340,
       "likes": 46
     },
     {
       "id": "CBqKJEPmolA",
       "title": "\"Luky, tengo 20 amigos y queremos jugar un 11 contra 11\" ⚽ Existe este mapa... ¿Debería estar en Roc",
       "published": "2026-12-15T10:45:44Z",
-      "views": 1345,
-      "likes": 43
+      "views": 1355,
+      "likes": 44
     },
     {
       "id": "SmQefi50Wq0",
       "title": "\"Luky, quiero practicar la precisión en los pinch\" 🎯 Este mapa te deja el arco cada vez más chico...",
       "published": "2026-12-14T10:42:10Z",
-      "views": 3353,
-      "likes": 51
+      "views": 3361,
+      "likes": 52
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3634,
-        "18-24": 6581,
-        "25-34": 7117,
-        "35-44": 1580,
-        "45-54": 704,
-        "55-64": 153,
-        "65+": 176
+        "13-17": 3652,
+        "18-24": 6605,
+        "25-34": 7139,
+        "35-44": 1582,
+        "45-54": 707,
+        "55-64": 152,
+        "65+": 177
       },
       "gender": {
-        "F": 685,
-        "M": 14425,
-        "U": 4835
+        "F": 683,
+        "M": 14484,
+        "U": 4847
       },
       "country": {
         "DE": 8,
         "PR": 98,
         "BE": 6,
-        "PT": 32,
+        "PT": 34,
         "JP": 3,
         "HN": 119,
-        "PY": 236,
+        "PY": 238,
         "DO": 89,
         "FR": 14,
         "HU": 6,
@@ -117,26 +117,26 @@
         "DZ": 8,
         "ID": 4,
         "GB": 5,
-        "OM": 3,
         "CA": 21,
         "EC": 316,
-        "US": 473,
+        "US": 476,
         "AD": 4,
-        "SV": 123,
+        "SV": 124,
         "UY": 467,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "CL": 1440,
+        "CL": 1450,
         "IT": 45,
-        "MX": 4405,
-        "CO": 786,
-        "GT": 167,
-        "ES": 1929,
-        "CR": 212,
-        "VE": 369,
+        "MX": 4422,
+        "KW": 3,
+        "CO": 788,
+        "GT": 169,
+        "ES": 1939,
+        "CR": 216,
+        "VE": 370,
         "PA": 84,
-        "AR": 7563,
+        "AR": 7578,
         "CU": 115,
         "AU": 10,
         "PE": 446,
