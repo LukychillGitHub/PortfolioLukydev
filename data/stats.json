@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:35:58.789Z",
+  "updated": "2026-12-19T04:57:19.706Z",
   "platforms": {
     "kick": null,
     "youtube": {
@@ -9,11 +9,11 @@
       "source": "api"
     },
     "twitch": {
-      "followers": 47704,
+      "followers": 47703,
       "source": "api"
     },
     "instagram": {
-      "followers": 20142,
+      "followers": 20166,
       "videos": 10,
       "source": "api"
     },
@@ -31,56 +31,56 @@
       "id": "yN1ZhbvWRZY",
       "title": "¿No te sale el chain dash? Te enseño a encadenar wavedash sin usar turbo en 3 pasos 🚀 #rocketleague",
       "published": "2026-12-18T14:01:56Z",
-      "views": 1573,
-      "likes": 67
+      "views": 2087,
+      "likes": 91
     },
     {
       "id": "djMkEQCWtmE",
       "title": "¿Te cuesta agarrar el flip reset? Te enseño cómo lo agarro yo en 3 simples pasos 🚀 #rocketleague #fl",
       "published": "2026-12-17T13:58:52Z",
-      "views": 3148,
-      "likes": 118
+      "views": 3428,
+      "likes": 123
     },
     {
       "id": "T9_EgVmdzLg",
       "title": "Así grabé este video 👇 y así lo editó mi IA 👆 Yo solo grabé. Cortes, subtítulos, zooms y sonidos los",
       "published": "2026-12-17T00:56:37Z",
-      "views": 1008,
+      "views": 1019,
       "likes": 16
     },
     {
       "id": "nLnCD2A-rRc",
       "title": "Título exclusivo y oculto de la Season 25 👀 Hay que hacer 6 flip resets en un partido… yo le metí 15",
       "published": "2026-12-16T20:54:43Z",
-      "views": 2212,
-      "likes": 111
+      "views": 2326,
+      "likes": 116
     },
     {
       "id": "HqqNkiQy3F8",
       "title": "¿Cómo hago para que la pelota quede pegada al auto? Mi AIR DRIBBLING en 3 pasos 🚀 #rocketleague #air",
       "published": "2026-12-16T13:51:23Z",
-      "views": 2793,
-      "likes": 110
+      "views": 2908,
+      "likes": 112
     },
     {
       "id": "0eRQYKa-v8A",
       "title": "Llegó la SEASON 25 de Rocket League 🔥 Te muestro todo lo nuevo: coronas, aros, Rocket Pass y tienda",
       "published": "2026-12-15T16:46:54Z",
-      "views": 3340,
-      "likes": 46
+      "views": 3543,
+      "likes": 47
     },
     {
       "id": "CBqKJEPmolA",
       "title": "\"Luky, tengo 20 amigos y queremos jugar un 11 contra 11\" ⚽ Existe este mapa... ¿Debería estar en Roc",
       "published": "2026-12-15T10:45:44Z",
-      "views": 1355,
+      "views": 1357,
       "likes": 44
     },
     {
       "id": "SmQefi50Wq0",
       "title": "\"Luky, quiero practicar la precisión en los pinch\" 🎯 Este mapa te deja el arco cada vez más chico...",
       "published": "2026-12-14T10:42:10Z",
-      "views": 3361,
+      "views": 3366,
       "likes": 52
     }
   ],
