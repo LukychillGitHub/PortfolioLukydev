@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:15:23.679Z",
+  "updated": "2026-12-20T23:24:12.012Z",
   "platforms": {
     "kick": null,
     "youtube": {
@@ -9,11 +9,11 @@
       "source": "api"
     },
     "twitch": {
-      "followers": 47700,
+      "followers": 47699,
       "source": "api"
     },
     "instagram": {
-      "followers": 20240,
+      "followers": 20251,
       "videos": 10,
       "source": "api"
     },
@@ -31,74 +31,74 @@
       "id": "qpo_dP9juUQ",
       "title": "¿Cómo hacen los pros para ir saltando por la pared? El WALL DASH en 3 pasos (con mi control en panta",
       "published": "2026-12-20T13:10:28Z",
-      "views": 860,
-      "likes": 38
+      "views": 1559,
+      "likes": 50
     },
     {
       "id": "kZieCiO7Q4o",
       "title": "Mecánicas que no sirven para tanto… pero yo las sé hacer 😅 ¿Cuál querés aprender? #rocketleague #mec",
       "published": "2026-12-19T13:06:13Z",
-      "views": 2467,
-      "likes": 83
+      "views": 2652,
+      "likes": 87
     },
     {
       "id": "yN1ZhbvWRZY",
       "title": "¿No te sale el chain dash? Te enseño a encadenar wavedash sin usar turbo en 3 pasos 🚀 #rocketleague",
       "published": "2026-12-18T14:01:56Z",
-      "views": 6365,
-      "likes": 385
+      "views": 6518,
+      "likes": 389
     },
     {
       "id": "djMkEQCWtmE",
       "title": "¿Te cuesta agarrar el flip reset? Te enseño cómo lo agarro yo en 3 simples pasos 🚀 #rocketleague #fl",
       "published": "2026-12-17T13:58:52Z",
-      "views": 4650,
-      "likes": 189
+      "views": 5004,
+      "likes": 194
     },
     {
       "id": "T9_EgVmdzLg",
       "title": "Así grabé este video 👇 y así lo editó mi IA 👆 Yo solo grabé. Cortes, subtítulos, zooms y sonidos los",
       "published": "2026-12-17T00:56:37Z",
-      "views": 1048,
+      "views": 1050,
       "likes": 18
     },
     {
       "id": "nLnCD2A-rRc",
       "title": "Título exclusivo y oculto de la Season 25 👀 Hay que hacer 6 flip resets en un partido… yo le metí 15",
       "published": "2026-12-16T20:54:43Z",
-      "views": 3080,
-      "likes": 154
+      "views": 3144,
+      "likes": 157
     },
     {
       "id": "HqqNkiQy3F8",
       "title": "¿Cómo hago para que la pelota quede pegada al auto? Mi AIR DRIBBLING en 3 pasos 🚀 #rocketleague #air",
       "published": "2026-12-16T13:51:23Z",
-      "views": 3352,
+      "views": 3379,
       "likes": 138
     },
     {
       "id": "0eRQYKa-v8A",
       "title": "Llegó la SEASON 25 de Rocket League 🔥 Te muestro todo lo nuevo: coronas, aros, Rocket Pass y tienda",
       "published": "2026-12-15T16:46:54Z",
-      "views": 3792,
+      "views": 3816,
       "likes": 50
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3667,
-        "18-24": 6640,
-        "25-34": 7166,
-        "35-44": 1588,
+        "13-17": 3682,
+        "18-24": 6657,
+        "25-34": 7189,
+        "35-44": 1594,
         "45-54": 708,
-        "55-64": 153,
-        "65+": 178
+        "55-64": 154,
+        "65+": 179
       },
       "gender": {
-        "F": 683,
-        "M": 14556,
-        "U": 4861
+        "F": 682,
+        "M": 14607,
+        "U": 4874
       },
       "country": {
         "DE": 7,
@@ -106,13 +106,13 @@
         "BE": 6,
         "PT": 34,
         "JP": 3,
-        "HN": 120,
-        "PY": 238,
+        "HN": 121,
+        "PY": 239,
         "DO": 89,
         "FR": 14,
         "HU": 6,
         "BO": 85,
-        "BR": 103,
+        "BR": 104,
         "MA": 7,
         "DZ": 8,
         "ID": 4,
@@ -120,26 +120,26 @@
         "OM": 3,
         "CA": 21,
         "EC": 318,
-        "US": 485,
+        "US": 487,
         "AD": 4,
         "SV": 124,
-        "UY": 473,
+        "UY": 474,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "CL": 1462,
+        "CL": 1466,
         "IT": 45,
-        "MX": 4443,
-        "CO": 798,
+        "MX": 4464,
+        "CO": 804,
         "GT": 168,
-        "ES": 1949,
+        "ES": 1958,
         "CR": 216,
         "VE": 371,
-        "PA": 87,
-        "AR": 7592,
-        "CU": 115,
+        "PA": 88,
+        "AR": 7605,
+        "CU": 116,
         "AU": 10,
-        "PE": 445,
+        "PE": 447,
         "CZ": 3,
         "TN": 4,
         "NI": 61,
