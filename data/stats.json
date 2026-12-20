@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-20T01:49:26.603Z",
+  "updated": "2026-12-20T07:56:26.783Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9340003,
+      "views": 9346350,
       "videos": 751,
       "source": "api"
     },
     "twitch": {
-      "followers": 47703,
+      "followers": 47701,
       "source": "api"
     },
     "instagram": {
-      "followers": 20205,
+      "followers": 20218,
       "videos": 10,
       "source": "api"
     },
@@ -31,82 +31,82 @@
       "id": "kZieCiO7Q4o",
       "title": "Mecánicas que no sirven para tanto… pero yo las sé hacer 😅 ¿Cuál querés aprender? #rocketleague #mec",
       "published": "2026-12-19T13:06:13Z",
-      "views": 1513,
-      "likes": 55
+      "views": 1930,
+      "likes": 73
     },
     {
       "id": "yN1ZhbvWRZY",
       "title": "¿No te sale el chain dash? Te enseño a encadenar wavedash sin usar turbo en 3 pasos 🚀 #rocketleague",
       "published": "2026-12-18T14:01:56Z",
-      "views": 5286,
-      "likes": 333
+      "views": 5869,
+      "likes": 360
     },
     {
       "id": "djMkEQCWtmE",
       "title": "¿Te cuesta agarrar el flip reset? Te enseño cómo lo agarro yo en 3 simples pasos 🚀 #rocketleague #fl",
       "published": "2026-12-17T13:58:52Z",
-      "views": 4135,
-      "likes": 163
+      "views": 4308,
+      "likes": 171
     },
     {
       "id": "T9_EgVmdzLg",
       "title": "Así grabé este video 👇 y así lo editó mi IA 👆 Yo solo grabé. Cortes, subtítulos, zooms y sonidos los",
       "published": "2026-12-17T00:56:37Z",
-      "views": 1037,
-      "likes": 17
+      "views": 1040,
+      "likes": 18
     },
     {
       "id": "nLnCD2A-rRc",
       "title": "Título exclusivo y oculto de la Season 25 👀 Hay que hacer 6 flip resets en un partido… yo le metí 15",
       "published": "2026-12-16T20:54:43Z",
-      "views": 2740,
-      "likes": 144
+      "views": 2855,
+      "likes": 147
     },
     {
       "id": "HqqNkiQy3F8",
       "title": "¿Cómo hago para que la pelota quede pegada al auto? Mi AIR DRIBBLING en 3 pasos 🚀 #rocketleague #air",
       "published": "2026-12-16T13:51:23Z",
-      "views": 3149,
-      "likes": 128
+      "views": 3232,
+      "likes": 134
     },
     {
       "id": "0eRQYKa-v8A",
       "title": "Llegó la SEASON 25 de Rocket League 🔥 Te muestro todo lo nuevo: coronas, aros, Rocket Pass y tienda",
       "published": "2026-12-15T16:46:54Z",
-      "views": 3748,
+      "views": 3766,
       "likes": 50
     },
     {
       "id": "CBqKJEPmolA",
       "title": "\"Luky, tengo 20 amigos y queremos jugar un 11 contra 11\" ⚽ Existe este mapa... ¿Debería estar en Roc",
       "published": "2026-12-15T10:45:44Z",
-      "views": 1367,
-      "likes": 44
+      "views": 1371,
+      "likes": 45
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3652,
-        "18-24": 6605,
-        "25-34": 7139,
-        "35-44": 1582,
-        "45-54": 707,
-        "55-64": 152,
-        "65+": 177
+        "13-17": 3667,
+        "18-24": 6640,
+        "25-34": 7166,
+        "35-44": 1588,
+        "45-54": 708,
+        "55-64": 153,
+        "65+": 178
       },
       "gender": {
         "F": 683,
-        "M": 14484,
-        "U": 4847
+        "M": 14556,
+        "U": 4861
       },
       "country": {
-        "DE": 8,
+        "DE": 7,
         "PR": 98,
         "BE": 6,
         "PT": 34,
         "JP": 3,
-        "HN": 119,
+        "HN": 120,
         "PY": 238,
         "DO": 89,
         "FR": 14,
@@ -117,32 +117,32 @@
         "DZ": 8,
         "ID": 4,
         "GB": 5,
+        "OM": 3,
         "CA": 21,
-        "EC": 316,
-        "US": 476,
+        "EC": 318,
+        "US": 485,
         "AD": 4,
         "SV": 124,
-        "UY": 467,
+        "UY": 473,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "CL": 1450,
+        "CL": 1462,
         "IT": 45,
-        "MX": 4422,
-        "KW": 3,
-        "CO": 788,
-        "GT": 169,
-        "ES": 1939,
+        "MX": 4443,
+        "CO": 798,
+        "GT": 168,
+        "ES": 1949,
         "CR": 216,
-        "VE": 370,
-        "PA": 84,
-        "AR": 7578,
+        "VE": 371,
+        "PA": 87,
+        "AR": 7592,
         "CU": 115,
         "AU": 10,
-        "PE": 446,
+        "PE": 445,
         "CZ": 3,
         "TN": 4,
-        "NI": 62,
+        "NI": 61,
         "PL": 5,
         "RO": 3,
         "TR": 4
