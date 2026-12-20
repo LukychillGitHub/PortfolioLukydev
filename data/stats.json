@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T07:56:26.783Z",
+  "updated": "2026-12-20T14:22:56.538Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
       "views": 9346350,
-      "videos": 751,
+      "videos": 752,
       "source": "api"
     },
     "twitch": {
@@ -13,7 +13,7 @@
       "source": "api"
     },
     "instagram": {
-      "followers": 20218,
+      "followers": 20225,
       "videos": 10,
       "source": "api"
     },
@@ -28,60 +28,60 @@
   },
   "youtubeLatest": [
     {
+      "id": "qpo_dP9juUQ",
+      "title": "¿Cómo hacen los pros para ir saltando por la pared? El WALL DASH en 3 pasos (con mi control en panta",
+      "published": "2026-12-20T13:10:28Z",
+      "views": 111,
+      "likes": 5
+    },
+    {
       "id": "kZieCiO7Q4o",
       "title": "Mecánicas que no sirven para tanto… pero yo las sé hacer 😅 ¿Cuál querés aprender? #rocketleague #mec",
       "published": "2026-12-19T13:06:13Z",
-      "views": 1930,
-      "likes": 73
+      "views": 2294,
+      "likes": 78
     },
     {
       "id": "yN1ZhbvWRZY",
       "title": "¿No te sale el chain dash? Te enseño a encadenar wavedash sin usar turbo en 3 pasos 🚀 #rocketleague",
       "published": "2026-12-18T14:01:56Z",
-      "views": 5869,
-      "likes": 360
+      "views": 6165,
+      "likes": 376
     },
     {
       "id": "djMkEQCWtmE",
       "title": "¿Te cuesta agarrar el flip reset? Te enseño cómo lo agarro yo en 3 simples pasos 🚀 #rocketleague #fl",
       "published": "2026-12-17T13:58:52Z",
-      "views": 4308,
-      "likes": 171
+      "views": 4512,
+      "likes": 179
     },
     {
       "id": "T9_EgVmdzLg",
       "title": "Así grabé este video 👇 y así lo editó mi IA 👆 Yo solo grabé. Cortes, subtítulos, zooms y sonidos los",
       "published": "2026-12-17T00:56:37Z",
-      "views": 1040,
+      "views": 1048,
       "likes": 18
     },
     {
       "id": "nLnCD2A-rRc",
       "title": "Título exclusivo y oculto de la Season 25 👀 Hay que hacer 6 flip resets en un partido… yo le metí 15",
       "published": "2026-12-16T20:54:43Z",
-      "views": 2855,
-      "likes": 147
+      "views": 2956,
+      "likes": 152
     },
     {
       "id": "HqqNkiQy3F8",
       "title": "¿Cómo hago para que la pelota quede pegada al auto? Mi AIR DRIBBLING en 3 pasos 🚀 #rocketleague #air",
       "published": "2026-12-16T13:51:23Z",
-      "views": 3232,
-      "likes": 134
+      "views": 3305,
+      "likes": 137
     },
     {
       "id": "0eRQYKa-v8A",
       "title": "Llegó la SEASON 25 de Rocket League 🔥 Te muestro todo lo nuevo: coronas, aros, Rocket Pass y tienda",
       "published": "2026-12-15T16:46:54Z",
-      "views": 3766,
+      "views": 3780,
       "likes": 50
-    },
-    {
-      "id": "CBqKJEPmolA",
-      "title": "\"Luky, tengo 20 amigos y queremos jugar un 11 contra 11\" ⚽ Existe este mapa... ¿Debería estar en Roc",
-      "published": "2026-12-15T10:45:44Z",
-      "views": 1371,
-      "likes": 45
     }
   ],
   "audience": {
