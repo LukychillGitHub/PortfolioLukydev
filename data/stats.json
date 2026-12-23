@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:11:39.239Z",
+  "updated": "2026-12-23T00:22:54.663Z",
   "platforms": {
     "kick": null,
     "youtube": {
@@ -9,11 +9,11 @@
       "source": "api"
     },
     "twitch": {
-      "followers": 47698,
+      "followers": 47697,
       "source": "api"
     },
     "instagram": {
-      "followers": 20357,
+      "followers": 20381,
       "videos": 10,
       "source": "api"
     },
@@ -31,74 +31,74 @@
       "id": "iXAkviMsKNs",
       "title": "La mecánica más pedida: FLIP RESET en 3 pasos simples 🔥🚀 #rocketleague #flipreset #rocketleaguetutor",
       "published": "2026-12-22T18:23:31Z",
-      "views": 17,
-      "likes": 0
+      "views": 1337,
+      "likes": 48
     },
     {
       "id": "bLkIua2IRlA",
       "title": "¿Cómo hago para que el Kuxir Pinch me salga siempre al arco? Te lo enseño en 3 pasos 🚀 #rocketleague",
       "published": "2026-12-21T13:14:46Z",
-      "views": 3422,
-      "likes": 195
+      "views": 3739,
+      "likes": 225
     },
     {
       "id": "qpo_dP9juUQ",
       "title": "¿Cómo hacen los pros para ir saltando por la pared? El WALL DASH en 3 pasos (con mi control en panta",
       "published": "2026-12-20T13:10:28Z",
-      "views": 3270,
-      "likes": 141
+      "views": 3401,
+      "likes": 150
     },
     {
       "id": "kZieCiO7Q4o",
       "title": "Mecánicas que no sirven para tanto… pero yo las sé hacer 😅 ¿Cuál querés aprender? #rocketleague #mec",
       "published": "2026-12-19T13:06:13Z",
-      "views": 3236,
+      "views": 3271,
       "likes": 118
     },
     {
       "id": "yN1ZhbvWRZY",
       "title": "¿No te sale el chain dash? Te enseño a encadenar wavedash sin usar turbo en 3 pasos 🚀 #rocketleague",
       "published": "2026-12-18T14:01:56Z",
-      "views": 7522,
-      "likes": 439
+      "views": 7915,
+      "likes": 456
     },
     {
       "id": "djMkEQCWtmE",
       "title": "¿Te cuesta agarrar el flip reset? Te enseño cómo lo agarro yo en 3 simples pasos 🚀 #rocketleague #fl",
       "published": "2026-12-17T13:58:52Z",
-      "views": 6536,
-      "likes": 243
+      "views": 6591,
+      "likes": 249
     },
     {
       "id": "T9_EgVmdzLg",
       "title": "Así grabé este video 👇 y así lo editó mi IA 👆 Yo solo grabé. Cortes, subtítulos, zooms y sonidos los",
       "published": "2026-12-17T00:56:37Z",
-      "views": 1086,
+      "views": 1091,
       "likes": 19
     },
     {
       "id": "nLnCD2A-rRc",
       "title": "Título exclusivo y oculto de la Season 25 👀 Hay que hacer 6 flip resets en un partido… yo le metí 15",
       "published": "2026-12-16T20:54:43Z",
-      "views": 3549,
+      "views": 3599,
       "likes": 170
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3683,
-        "18-24": 6670,
-        "25-34": 7215,
-        "35-44": 1601,
-        "45-54": 710,
+        "13-17": 3701,
+        "18-24": 6683,
+        "25-34": 7232,
+        "35-44": 1609,
+        "45-54": 712,
         "55-64": 154,
         "65+": 179
       },
       "gender": {
-        "F": 683,
-        "M": 14649,
-        "U": 4880
+        "F": 682,
+        "M": 14695,
+        "U": 4893
       },
       "country": {
         "DE": 7,
@@ -106,38 +106,38 @@
         "BE": 6,
         "PT": 34,
         "JP": 3,
-        "HN": 121,
-        "PY": 239,
+        "HN": 120,
+        "PY": 241,
         "DO": 89,
         "FR": 14,
         "HU": 6,
-        "BO": 87,
-        "BR": 103,
+        "BO": 88,
+        "BR": 104,
         "MA": 7,
         "DZ": 8,
         "ID": 4,
         "GB": 5,
-        "OM": 3,
         "CA": 21,
-        "EC": 318,
-        "US": 489,
+        "EC": 319,
+        "US": 491,
         "AD": 4,
         "SV": 124,
-        "UY": 475,
+        "UY": 476,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "CL": 1468,
+        "CL": 1478,
         "IT": 45,
-        "MX": 4475,
+        "MX": 4491,
+        "KW": 3,
         "CO": 804,
-        "GT": 168,
-        "ES": 1963,
-        "CR": 217,
+        "GT": 169,
+        "ES": 1968,
+        "CR": 220,
         "VE": 373,
         "PA": 88,
-        "AR": 7624,
-        "CU": 116,
+        "AR": 7639,
+        "CU": 117,
         "AU": 10,
         "PE": 450,
         "CZ": 3,
