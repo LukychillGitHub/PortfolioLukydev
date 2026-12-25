@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25T10:16:36.826Z",
+  "updated": "2026-12-25T17:38:59.335Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9415029,
-      "videos": 756,
+      "views": 9418663,
+      "videos": 757,
       "source": "api"
     },
     "twitch": {
@@ -13,7 +13,7 @@
       "source": "api"
     },
     "instagram": {
-      "followers": 20510,
+      "followers": 20509,
       "videos": 10,
       "source": "api"
     },
@@ -28,60 +28,60 @@
   },
   "youtubeLatest": [
     {
+      "id": "fuLnhhwUZms",
+      "title": "¿No sabés cómo pasar a tu rival en 1v1? Aprendé el FLICK en 3 pasos 💥 #rocketleague #flick #rocketle",
+      "published": "2026-12-25T13:34:43Z",
+      "views": 1131,
+      "likes": 24
+    },
+    {
       "id": "nw1R4S_ZgGs",
       "title": "\"Luky, ¿me enseñás a hacer DRIBBLING?\" Te lo explico en 3 pasos ⚽🚗 #rocketleague #dribbling #rocketl",
       "published": "2026-12-24T13:31:14Z",
-      "views": 1781,
-      "likes": 62
+      "views": 1894,
+      "likes": 64
     },
     {
       "id": "b8Wt8kEjWVs",
       "title": "¿No llegás a las pelotas que te quedan atrás? Aprendé el HALF FLIP en 3 pasos 🔄🚀 #rocketleague #half",
       "published": "2026-12-23T13:28:49Z",
-      "views": 5285,
-      "likes": 243
+      "views": 5388,
+      "likes": 253
     },
     {
       "id": "iXAkviMsKNs",
       "title": "La mecánica más pedida: FLIP RESET en 3 pasos simples 🔥🚀 #rocketleague #flipreset #rocketleaguetutor",
       "published": "2026-12-22T18:23:31Z",
-      "views": 5985,
-      "likes": 282
+      "views": 6119,
+      "likes": 284
     },
     {
       "id": "bLkIua2IRlA",
       "title": "¿Cómo hago para que el Kuxir Pinch me salga siempre al arco? Te lo enseño en 3 pasos 🚀 #rocketleague",
       "published": "2026-12-21T13:14:46Z",
-      "views": 4886,
-      "likes": 326
+      "views": 4920,
+      "likes": 331
     },
     {
       "id": "qpo_dP9juUQ",
       "title": "¿Cómo hacen los pros para ir saltando por la pared? El WALL DASH en 3 pasos (con mi control en panta",
       "published": "2026-12-20T13:10:28Z",
-      "views": 4074,
+      "views": 4095,
       "likes": 196
     },
     {
       "id": "kZieCiO7Q4o",
       "title": "Mecánicas que no sirven para tanto… pero yo las sé hacer 😅 ¿Cuál querés aprender? #rocketleague #mec",
       "published": "2026-12-19T13:06:13Z",
-      "views": 3485,
-      "likes": 129
+      "views": 3493,
+      "likes": 130
     },
     {
       "id": "yN1ZhbvWRZY",
       "title": "¿No te sale el chain dash? Te enseño a encadenar wavedash sin usar turbo en 3 pasos 🚀 #rocketleague",
       "published": "2026-12-18T14:01:56Z",
-      "views": 8908,
+      "views": 8962,
       "likes": 488
-    },
-    {
-      "id": "djMkEQCWtmE",
-      "title": "¿Te cuesta agarrar el flip reset? Te enseño cómo lo agarro yo en 3 simples pasos 🚀 #rocketleague #fl",
-      "published": "2026-12-17T13:58:52Z",
-      "views": 7522,
-      "likes": 263
     }
   ],
   "audience": {
