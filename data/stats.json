@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:38:59.335Z",
+  "updated": "2026-12-25T22:45:16.964Z",
   "platforms": {
     "kick": null,
     "youtube": {
@@ -13,7 +13,7 @@
       "source": "api"
     },
     "instagram": {
-      "followers": 20509,
+      "followers": 20521,
       "videos": 10,
       "source": "api"
     },
@@ -31,115 +31,115 @@
       "id": "fuLnhhwUZms",
       "title": "¿No sabés cómo pasar a tu rival en 1v1? Aprendé el FLICK en 3 pasos 💥 #rocketleague #flick #rocketle",
       "published": "2026-12-25T13:34:43Z",
-      "views": 1131,
-      "likes": 24
+      "views": 2200,
+      "likes": 35
     },
     {
       "id": "nw1R4S_ZgGs",
       "title": "\"Luky, ¿me enseñás a hacer DRIBBLING?\" Te lo explico en 3 pasos ⚽🚗 #rocketleague #dribbling #rocketl",
       "published": "2026-12-24T13:31:14Z",
-      "views": 1894,
-      "likes": 64
+      "views": 2043,
+      "likes": 70
     },
     {
       "id": "b8Wt8kEjWVs",
       "title": "¿No llegás a las pelotas que te quedan atrás? Aprendé el HALF FLIP en 3 pasos 🔄🚀 #rocketleague #half",
       "published": "2026-12-23T13:28:49Z",
-      "views": 5388,
-      "likes": 253
+      "views": 5492,
+      "likes": 261
     },
     {
       "id": "iXAkviMsKNs",
       "title": "La mecánica más pedida: FLIP RESET en 3 pasos simples 🔥🚀 #rocketleague #flipreset #rocketleaguetutor",
       "published": "2026-12-22T18:23:31Z",
-      "views": 6119,
-      "likes": 284
+      "views": 6270,
+      "likes": 286
     },
     {
       "id": "bLkIua2IRlA",
       "title": "¿Cómo hago para que el Kuxir Pinch me salga siempre al arco? Te lo enseño en 3 pasos 🚀 #rocketleague",
       "published": "2026-12-21T13:14:46Z",
-      "views": 4920,
-      "likes": 331
+      "views": 4995,
+      "likes": 340
     },
     {
       "id": "qpo_dP9juUQ",
       "title": "¿Cómo hacen los pros para ir saltando por la pared? El WALL DASH en 3 pasos (con mi control en panta",
       "published": "2026-12-20T13:10:28Z",
-      "views": 4095,
-      "likes": 196
+      "views": 4117,
+      "likes": 197
     },
     {
       "id": "kZieCiO7Q4o",
       "title": "Mecánicas que no sirven para tanto… pero yo las sé hacer 😅 ¿Cuál querés aprender? #rocketleague #mec",
       "published": "2026-12-19T13:06:13Z",
-      "views": 3493,
+      "views": 3498,
       "likes": 130
     },
     {
       "id": "yN1ZhbvWRZY",
       "title": "¿No te sale el chain dash? Te enseño a encadenar wavedash sin usar turbo en 3 pasos 🚀 #rocketleague",
       "published": "2026-12-18T14:01:56Z",
-      "views": 8962,
-      "likes": 488
+      "views": 8992,
+      "likes": 489
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3731,
-        "18-24": 6728,
-        "25-34": 7288,
-        "35-44": 1616,
-        "45-54": 721,
-        "55-64": 153,
-        "65+": 181
+        "13-17": 3732,
+        "18-24": 6737,
+        "25-34": 7294,
+        "35-44": 1617,
+        "45-54": 724,
+        "55-64": 154,
+        "65+": 183
       },
       "gender": {
         "F": 685,
-        "M": 14798,
-        "U": 4935
+        "M": 14816,
+        "U": 4940
       },
       "country": {
-        "DE": 7,
+        "DE": 9,
         "PR": 100,
         "BE": 6,
         "PT": 34,
         "JP": 3,
-        "HN": 122,
+        "HN": 121,
         "PY": 245,
         "DO": 89,
         "FR": 13,
         "HU": 6,
         "BO": 89,
-        "BR": 105,
+        "BR": 106,
         "MA": 7,
         "DZ": 8,
         "ID": 4,
         "GB": 5,
         "CA": 21,
         "EC": 322,
-        "US": 496,
+        "US": 498,
         "AD": 4,
-        "SV": 127,
+        "SV": 128,
         "UY": 479,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
-        "CL": 1492,
-        "IT": 45,
-        "MX": 4528,
+        "CL": 1491,
+        "IT": 46,
+        "MX": 4530,
         "KW": 3,
-        "CO": 807,
+        "CO": 803,
         "GT": 173,
-        "ES": 1988,
+        "ES": 1999,
         "CR": 224,
-        "VE": 375,
+        "VE": 376,
         "PA": 92,
-        "AR": 7676,
-        "CU": 115,
+        "AR": 7681,
+        "CU": 116,
         "AU": 10,
-        "PE": 454,
+        "PE": 455,
         "CZ": 3,
         "TN": 4,
         "NI": 61,
