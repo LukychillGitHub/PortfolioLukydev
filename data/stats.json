@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-27T19:38:12.989Z",
+  "updated": "2026-12-27T23:43:05.781Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
       "views": 9442605,
-      "videos": 762,
+      "videos": 763,
       "source": "api"
     },
     "twitch": {
@@ -13,7 +13,7 @@
       "source": "api"
     },
     "instagram": {
-      "followers": 20569,
+      "followers": 20582,
       "videos": 10,
       "source": "api"
     },
@@ -28,121 +28,121 @@
   },
   "youtubeLatest": [
     {
+      "id": "R62GIpBJqVI",
+      "title": "La IA hizo un juego para el que no sabe perder: revancha o salís 😂 ¿Vos qué hacés? Video completo en",
+      "published": "2026-12-27T21:45:03Z",
+      "views": 424,
+      "likes": 5
+    },
+    {
       "id": "1Uv9v5pVadE",
       "title": "Así crearon las IAs un Street Fighter de dioses griegos: escenarios, personajes, movimiento y ultis",
       "published": "2026-12-27T17:43:56Z",
-      "views": 268,
-      "likes": 5
+      "views": 562,
+      "likes": 10
     },
     {
       "id": "eitS7AL5Z0U",
       "title": "Mi secreto para el AIR DRIBBLING: saltá cuando le pegás 🤫🚀 #rocketleague #airdribble #rocketleaguetu",
       "published": "2026-12-27T13:42:02Z",
-      "views": 1404,
-      "likes": 64
+      "views": 2104,
+      "likes": 91
     },
     {
       "id": "cmixwQCg6eA",
       "title": "Junté a Gemini, ChatGPT y Claude para crear un Street Fighter de dioses griegos ⚡ ¿Vos lo jugarías?",
       "published": "2026-12-27T03:40:27Z",
-      "views": 974,
+      "views": 1006,
       "likes": 12
     },
     {
       "id": "7ZoAk3pJ_-M",
       "title": "Junté 3 IAs y crearon un Street Fighter de dioses griegos",
       "published": "2026-12-27T01:55:45Z",
-      "views": 269,
+      "views": 412,
       "likes": 8
     },
     {
       "id": "dFJdZpEycws",
       "title": "El secreto del CEILING SHOT: saltar hacia el techo 🤯 Aprendelo en 3 pasos #rocketleague #ceilingshot",
       "published": "2026-12-26T13:37:47Z",
-      "views": 3261,
-      "likes": 187
+      "views": 3451,
+      "likes": 196
     },
     {
       "id": "fuLnhhwUZms",
       "title": "¿No sabés cómo pasar a tu rival en 1v1? Aprendé el FLICK en 3 pasos 💥 #rocketleague #flick #rocketle",
       "published": "2026-12-25T13:34:43Z",
-      "views": 4626,
-      "likes": 51
+      "views": 4716,
+      "likes": 52
     },
     {
       "id": "nw1R4S_ZgGs",
       "title": "\"Luky, ¿me enseñás a hacer DRIBBLING?\" Te lo explico en 3 pasos ⚽🚗 #rocketleague #dribbling #rocketl",
       "published": "2026-12-24T13:31:14Z",
-      "views": 2618,
-      "likes": 110
-    },
-    {
-      "id": "b8Wt8kEjWVs",
-      "title": "¿No llegás a las pelotas que te quedan atrás? Aprendé el HALF FLIP en 3 pasos 🔄🚀 #rocketleague #half",
-      "published": "2026-12-23T13:28:49Z",
-      "views": 6434,
-      "likes": 313
+      "views": 2657,
+      "likes": 115
     }
   ],
   "audience": {
     "instagram": {
       "age": {
-        "13-17": 3732,
-        "18-24": 6747,
-        "25-34": 7308,
-        "35-44": 1624,
-        "45-54": 725,
-        "55-64": 153,
+        "13-17": 3735,
+        "18-24": 6743,
+        "25-34": 7307,
+        "35-44": 1629,
+        "45-54": 719,
+        "55-64": 155,
         "65+": 183
       },
       "gender": {
         "F": 686,
-        "M": 14841,
+        "M": 14840,
         "U": 4945
       },
       "country": {
         "DE": 9,
-        "PR": 101,
+        "PR": 102,
         "BE": 6,
         "PT": 34,
         "JP": 3,
-        "HN": 121,
+        "HN": 120,
         "PY": 245,
         "DO": 90,
         "FR": 13,
         "HU": 6,
         "BO": 89,
-        "BR": 106,
+        "BR": 105,
         "MA": 7,
         "DZ": 8,
         "ID": 4,
         "GB": 5,
+        "OM": 3,
         "CA": 21,
-        "EC": 321,
-        "US": 499,
-        "AD": 4,
-        "SV": 128,
-        "UY": 479,
+        "EC": 320,
+        "US": 500,
+        "AD": 5,
+        "SV": 129,
+        "UY": 478,
         "IN": 7,
         "CH": 11,
         "IQ": 4,
         "CL": 1493,
         "IT": 46,
-        "MX": 4544,
-        "KW": 3,
-        "CO": 808,
+        "MX": 4539,
+        "CO": 809,
         "GT": 174,
-        "ES": 2002,
+        "ES": 2006,
         "CR": 224,
         "VE": 376,
-        "PA": 92,
+        "PA": 91,
         "AR": 7684,
         "CU": 116,
         "AU": 10,
-        "PE": 456,
+        "PE": 458,
         "CZ": 3,
         "TN": 4,
-        "NI": 61,
+        "NI": 60,
         "PL": 5,
         "RO": 4,
         "TR": 4
