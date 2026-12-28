@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-27T23:43:05.781Z",
+  "updated": "2026-12-28T06:03:07.397Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
-      "views": 9442605,
-      "videos": 763,
+      "views": 9452509,
+      "videos": 764,
       "source": "api"
     },
     "twitch": {
@@ -13,7 +13,7 @@
       "source": "api"
     },
     "instagram": {
-      "followers": 20582,
+      "followers": 20601,
       "videos": 10,
       "source": "api"
     },
@@ -28,60 +28,60 @@
   },
   "youtubeLatest": [
     {
+      "id": "lMDFJc4CpL4",
+      "title": "¿Jugarías un juego creado por una IA? 🤔 Te leo: ¿anti o pro IA? Video completo en mi canal de YouTub",
+      "published": "2026-12-28T00:46:22Z",
+      "views": 978,
+      "likes": 6
+    },
+    {
       "id": "R62GIpBJqVI",
       "title": "La IA hizo un juego para el que no sabe perder: revancha o salís 😂 ¿Vos qué hacés? Video completo en",
       "published": "2026-12-27T21:45:03Z",
-      "views": 424,
-      "likes": 5
+      "views": 1078,
+      "likes": 12
     },
     {
       "id": "1Uv9v5pVadE",
       "title": "Así crearon las IAs un Street Fighter de dioses griegos: escenarios, personajes, movimiento y ultis",
       "published": "2026-12-27T17:43:56Z",
-      "views": 562,
-      "likes": 10
+      "views": 635,
+      "likes": 13
     },
     {
       "id": "eitS7AL5Z0U",
       "title": "Mi secreto para el AIR DRIBBLING: saltá cuando le pegás 🤫🚀 #rocketleague #airdribble #rocketleaguetu",
       "published": "2026-12-27T13:42:02Z",
-      "views": 2104,
-      "likes": 91
+      "views": 3081,
+      "likes": 138
     },
     {
       "id": "cmixwQCg6eA",
       "title": "Junté a Gemini, ChatGPT y Claude para crear un Street Fighter de dioses griegos ⚡ ¿Vos lo jugarías?",
       "published": "2026-12-27T03:40:27Z",
-      "views": 1006,
+      "views": 1039,
       "likes": 12
     },
     {
       "id": "7ZoAk3pJ_-M",
       "title": "Junté 3 IAs y crearon un Street Fighter de dioses griegos",
       "published": "2026-12-27T01:55:45Z",
-      "views": 412,
+      "views": 515,
       "likes": 8
     },
     {
       "id": "dFJdZpEycws",
       "title": "El secreto del CEILING SHOT: saltar hacia el techo 🤯 Aprendelo en 3 pasos #rocketleague #ceilingshot",
       "published": "2026-12-26T13:37:47Z",
-      "views": 3451,
-      "likes": 196
+      "views": 3595,
+      "likes": 208
     },
     {
       "id": "fuLnhhwUZms",
       "title": "¿No sabés cómo pasar a tu rival en 1v1? Aprendé el FLICK en 3 pasos 💥 #rocketleague #flick #rocketle",
       "published": "2026-12-25T13:34:43Z",
-      "views": 4716,
-      "likes": 52
-    },
-    {
-      "id": "nw1R4S_ZgGs",
-      "title": "\"Luky, ¿me enseñás a hacer DRIBBLING?\" Te lo explico en 3 pasos ⚽🚗 #rocketleague #dribbling #rocketl",
-      "published": "2026-12-24T13:31:14Z",
-      "views": 2657,
-      "likes": 115
+      "views": 4795,
+      "likes": 55
     }
   ],
   "audience": {
