@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-30T06:01:37.626Z",
+  "updated": "2026-12-30T14:05:10.029Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
       "views": 9469932,
-      "videos": 765,
+      "videos": 766,
       "source": "api"
     },
     "twitch": {
@@ -28,39 +28,46 @@
   },
   "youtubeLatest": [
     {
+      "id": "Fq2PHcC5MVM",
+      "title": "La IA hizo 15 cosas en un solo mes que rompieron internet: una ciudad que explota, la Biblia en anim",
+      "published": "2026-12-30T13:49:58Z",
+      "views": 21,
+      "likes": 0
+    },
+    {
       "id": "P3U4msPHVqs",
       "title": "Lo que la gente ya está creando con ChatGPT y Claude",
       "published": "2026-12-29T13:00:26Z",
-      "views": 43,
+      "views": 115,
       "likes": 1
     },
     {
       "id": "lMDFJc4CpL4",
       "title": "¿Jugarías un juego creado por una IA? 🤔 Te leo: ¿anti o pro IA? Video completo en mi canal de YouTub",
       "published": "2026-12-28T00:46:22Z",
-      "views": 1022,
+      "views": 1026,
       "likes": 6
     },
     {
       "id": "R62GIpBJqVI",
       "title": "La IA hizo un juego para el que no sabe perder: revancha o salís 😂 ¿Vos qué hacés? Video completo en",
       "published": "2026-12-27T21:45:03Z",
-      "views": 1109,
+      "views": 1110,
       "likes": 13
     },
     {
       "id": "1Uv9v5pVadE",
       "title": "Así crearon las IAs un Street Fighter de dioses griegos: escenarios, personajes, movimiento y ultis",
       "published": "2026-12-27T17:43:56Z",
-      "views": 841,
+      "views": 844,
       "likes": 14
     },
     {
       "id": "eitS7AL5Z0U",
       "title": "Mi secreto para el AIR DRIBBLING: saltá cuando le pegás 🤫🚀 #rocketleague #airdribble #rocketleaguetu",
       "published": "2026-12-27T13:42:02Z",
-      "views": 5367,
-      "likes": 238
+      "views": 5466,
+      "likes": 243
     },
     {
       "id": "cmixwQCg6eA",
@@ -73,15 +80,8 @@
       "id": "7ZoAk3pJ_-M",
       "title": "Junté 3 IAs y crearon un Street Fighter de dioses griegos",
       "published": "2026-12-27T01:55:45Z",
-      "views": 811,
+      "views": 851,
       "likes": 9
-    },
-    {
-      "id": "dFJdZpEycws",
-      "title": "El secreto del CEILING SHOT: saltar hacia el techo 🤯 Aprendelo en 3 pasos #rocketleague #ceilingshot",
-      "published": "2026-12-26T13:37:47Z",
-      "views": 4529,
-      "likes": 273
     }
   ],
   "audience": {
