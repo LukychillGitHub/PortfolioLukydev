@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T17:50:29.596Z",
+  "updated": "2026-12-31T23:27:03.589Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
       "views": 9481725,
-      "videos": 774,
+      "videos": 778,
       "source": "api"
     },
     "twitch": {
@@ -28,60 +28,60 @@
   },
   "youtubeLatest": [
     {
+      "id": "WXo3d0YcMUA",
+      "title": "Me tomé el tren Mitre a Tigre en el GTA de Claude y había un kayak 🛶 ¿Qué lugar de Argentina le agre",
+      "published": "2026-12-31T20:54:42Z",
+      "views": 691,
+      "likes": 13
+    },
+    {
+      "id": "Wf4biFwpoGA",
+      "title": "No le quise pagar al trapito en el GTA de Claude y terminé en el Hospital de Clínicas 🚑 ¿Vos le paga",
+      "published": "2026-12-31T19:54:45Z",
+      "views": 84,
+      "likes": 3
+    },
+    {
+      "id": "ZgK62jBD3K0",
+      "title": "En el GTA de Claude hay un cíber y Quique, el dueño, te pasa el truquito de las armas 🎮 ¿Qué truco u",
+      "published": "2026-12-31T18:53:56Z",
+      "views": 688,
+      "likes": 9
+    },
+    {
+      "id": "uKDHts9n0jc",
+      "title": "Iba manejando por el GTA de ChatGPT y me encontré con la Bombonera 🏟️ ¿De qué club sos? Video comple",
+      "published": "2026-12-31T17:54:01Z",
+      "views": 371,
+      "likes": 9
+    },
+    {
       "id": "iwhAo1zzA4k",
       "title": "ChatGPT metió el subte de Buenos Aires en su GTA y te podés subir a viajar 🚇 ¿Qué línea te tomás? Vi",
       "published": "2026-12-31T16:53:06Z",
-      "views": 15,
-      "likes": 0
+      "views": 705,
+      "likes": 14
     },
     {
       "id": "6O_blCp9hpg",
       "title": "Beto no avanzaba y el taxímetro sí, así que le robé el taxi 🚕 Este GTA lo hizo ChatGPT con Codex. ¿V",
       "published": "2026-12-31T15:52:55Z",
-      "views": 30,
-      "likes": 1
+      "views": 303,
+      "likes": 2
     },
     {
       "id": "XUc96bm8P-I",
       "title": "Le pedí un GTA a Gemini: el patrullero es invisible y vos sos la moto 🏍️ ¿Qué nota le ponés del 1 al",
       "published": "2026-12-31T14:52:33Z",
-      "views": 133,
-      "likes": 3
+      "views": 142,
+      "likes": 4
     },
     {
       "id": "GqGsOlqXZl4",
       "title": "Este GTA no lo hizo Rockstar: se lo pedí a Gemini, ChatGPT y Claude, ambientado en Argentina 🇦🇷 ¿Cuá",
       "published": "2026-12-31T13:51:53Z",
-      "views": 682,
+      "views": 982,
       "likes": 18
-    },
-    {
-      "id": "V1QGbwVjXso",
-      "title": "Hice GTA con 3 IAs y este fue el resultado",
-      "published": "2026-12-31T13:00:02Z",
-      "views": 18,
-      "likes": 3
-    },
-    {
-      "id": "bk4XE4DJzMY",
-      "title": "Asmongold hizo un juego en vivo con IA por 5 dólares: matar a las cucarachas de su casa 🪳 ¿Lo jugarí",
-      "published": "2026-12-30T22:51:09Z",
-      "views": 1056,
-      "likes": 14
-    },
-    {
-      "id": "zSIFvYpbMpk",
-      "title": "Un juego de barcos pirata hecho con IA en 20 minutos. Lo probé y casi me hunden 🏴‍☠️ ¿Qué juego le p",
-      "published": "2026-12-30T19:50:56Z",
-      "views": 182,
-      "likes": 3
-    },
-    {
-      "id": "U0uVKOWfdgk",
-      "title": "Una IA adivina la clave del celular mirando cómo se mueve el pulgar, sin ver la pantalla 📱 ¿Ya cambi",
-      "published": "2026-12-30T16:50:15Z",
-      "views": 1021,
-      "likes": 16
     }
   ],
   "audience": {
