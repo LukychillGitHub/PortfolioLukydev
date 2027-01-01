@@ -1,11 +1,11 @@
 {
-  "updated": "2027-01-01T15:45:00.868Z",
+  "updated": "2027-01-01T22:09:57.873Z",
   "platforms": {
     "kick": null,
     "youtube": {
       "followers": 108000,
       "views": 9493902,
-      "videos": 778,
+      "videos": 779,
       "source": "api"
     },
     "twitch": {
@@ -28,60 +28,60 @@
   },
   "youtubeLatest": [
     {
+      "id": "jre9-F0agLY",
+      "title": "¿Te imaginás aprender TODAS las mecánicas antes de Rocket League 2? 🚀 Más de 80, un video por día. M",
+      "published": "2027-01-01T21:56:19Z",
+      "views": 10,
+      "likes": 1
+    },
+    {
       "id": "WXo3d0YcMUA",
       "title": "Me tomé el tren Mitre a Tigre en el GTA de Claude y había un kayak 🛶 ¿Qué lugar de Argentina le agre",
       "published": "2026-12-31T20:54:42Z",
-      "views": 1086,
+      "views": 1096,
       "likes": 12
     },
     {
       "id": "Wf4biFwpoGA",
       "title": "No le quise pagar al trapito en el GTA de Claude y terminé en el Hospital de Clínicas 🚑 ¿Vos le paga",
       "published": "2026-12-31T19:54:45Z",
-      "views": 161,
+      "views": 175,
       "likes": 4
     },
     {
       "id": "ZgK62jBD3K0",
       "title": "En el GTA de Claude hay un cíber y Quique, el dueño, te pasa el truquito de las armas 🎮 ¿Qué truco u",
       "published": "2026-12-31T18:53:56Z",
-      "views": 970,
+      "views": 982,
       "likes": 7
     },
     {
       "id": "uKDHts9n0jc",
       "title": "Iba manejando por el GTA de ChatGPT y me encontré con la Bombonera 🏟️ ¿De qué club sos? Video comple",
       "published": "2026-12-31T17:54:01Z",
-      "views": 567,
-      "likes": 12
+      "views": 660,
+      "likes": 15
     },
     {
       "id": "iwhAo1zzA4k",
       "title": "ChatGPT metió el subte de Buenos Aires en su GTA y te podés subir a viajar 🚇 ¿Qué línea te tomás? Vi",
       "published": "2026-12-31T16:53:06Z",
-      "views": 1204,
+      "views": 1245,
       "likes": 16
     },
     {
       "id": "6O_blCp9hpg",
       "title": "Beto no avanzaba y el taxímetro sí, así que le robé el taxi 🚕 Este GTA lo hizo ChatGPT con Codex. ¿V",
       "published": "2026-12-31T15:52:55Z",
-      "views": 467,
-      "likes": 4
+      "views": 516,
+      "likes": 5
     },
     {
       "id": "XUc96bm8P-I",
       "title": "Le pedí un GTA a Gemini: el patrullero es invisible y vos sos la moto 🏍️ ¿Qué nota le ponés del 1 al",
       "published": "2026-12-31T14:52:33Z",
-      "views": 246,
+      "views": 275,
       "likes": 4
-    },
-    {
-      "id": "GqGsOlqXZl4",
-      "title": "Este GTA no lo hizo Rockstar: se lo pedí a Gemini, ChatGPT y Claude, ambientado en Argentina 🇦🇷 ¿Cuá",
-      "published": "2026-12-31T13:51:53Z",
-      "views": 1105,
-      "likes": 19
     }
   ],
   "audience": {
